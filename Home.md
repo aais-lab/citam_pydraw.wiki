@@ -1,1 +1,1 @@
-Welcome to the IntroductionPrograming-library wiki!
+Introduction Programing libraryの開発者向けドキュメントです。
