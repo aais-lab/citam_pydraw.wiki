@@ -1,5 +1,5 @@
 
-# Python　図形描画ライブラリ　Introduction Programing library(IP)
+# 図形描画ライブラリ　Introduction Programing library(IP)
 
 ## Overview
 
