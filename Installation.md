@@ -84,3 +84,4 @@ ModuleNotFoundError: No module named "IP.keyboard"
 
 パッケージのダウンロードもしくは展開時(zipでダウンロードした場合)にライブラリ内のIP.py等が欠損したことが原因です。
 ダウンロードもしくは展開をやり直して、以下のファイルが全てあることを確認してください。
+![IPファイル構成](https://github.com/aais-lab/IntroductionPrograming-library/assets/75377571/97f7fa3f-47e3-4e3f-8c2d-8a0ccf99f1ad)
