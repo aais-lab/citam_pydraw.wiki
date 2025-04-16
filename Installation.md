@@ -1,10 +1,6 @@
-# 導入方法
+# 動作要件
 
-***
-
-## 動作要件
-
-### 推奨環境
+## 推奨環境
 
 - OS : Mac OS Ventura 13 以降
 - Python : 3.10.5 以降
@@ -21,27 +17,27 @@ MacBook等のローカル環境に環境構築をしたくない場合、Docker�
 ウィンドウシステムへのアクセス等がWindowsとMacでは異なるため、Windowsでの動作は保証しません。
 詳細はリンク先リポジトリをご確認ください。
 
-### 動作確認済み環境
+## 動作確認済み環境
 
-#### Mac OS環境
+### Mac OS環境
 
 - CPU : Intel, Apple Silicon
 - OS : Mac OS Ventura 13, Sonoma 14, Sequoia 15
 - Python : 3.10.5, 3.11.5, 3.12.2
 
-#### Windows OS環境
+### Windows OS環境
 
 - OS : Windows10, Windows11
 - Python : 3.10.5, 3.11.5, 3.12.2
 動作はしますが、完動ではなく、音楽ファイルの再生ができません。
 今後可能であれば対応予定です。
 
-#### Linux環境
+### Linux環境
 
 - OS : Ubuntu 2024.4 LTS
 - Python : 3.10.5, 3.11.5, 3.12.2
 
-## インストール方法
+# インストール方法
 
 1. gitからクローン、もしくはZIPのダウンロード
 `git clone https://github.com/aais-lab/IntroductionPrograming-library.git`
@@ -51,9 +47,9 @@ MacBook等のローカル環境に環境構築をしたくない場合、Docker�
 
 今後、PyPlへの登録も検討中のため、導入手順には変化が生じる可能性があります。
 
-## 既知の環境構築トラブル
+# 既知の環境構築トラブル
 
-### Python 3.10系を使用している場合
+## Python 3.10系を使用している場合
 
 tkinter8.5がデフォルトで入っているようですが、[Pythonとtcl/tkの対応問題](https://www.python.org/download/mac/tcltk/)によって実行時にウィンドウが黒く表示される不具合が発生します。
 
@@ -74,7 +70,7 @@ pyenv install 3.10.x
 
 でおおよその場合解決します。
 
-### import IP 実行時にModuleNotFoundErrorが出て、エラー箇所がimport IP.IPの場合
+## import IP 実行時にModuleNotFoundErrorが出て、エラー箇所がimport IP.IPの場合
 
 他にも以下パターンは同様の原因です。
 ```
