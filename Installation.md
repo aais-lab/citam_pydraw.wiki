@@ -84,4 +84,3 @@ ModuleNotFoundError: No module named "IP.keyboard"
 
 パッケージのダウンロードもしくは展開時(zipでダウンロードした場合)にライブラリ内のIP.py等が欠損したことが原因です。
 ダウンロードもしくは展開をやり直して、以下のファイルが全てあることを確認してください。
-![IPファイル構成](wiki/Images/IP_file.png)
