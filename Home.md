@@ -77,12 +77,6 @@ window.show()
 
 ```
 
-# Author
-
-このライブラリは千葉工業大学 今野研究室13期生 山之内七穂が、指導教員である今野将教授の依頼を受けて作成しました。
-
-2026年度までの改修・保守・管理は[山之内七穂](https://github.com/ClairdelunaEve)が担当し、それ以後17期生の誰かに引き継ぐ予定です。
-
 # Licence
 
 The source code is licensed 3-Clause BSD.
