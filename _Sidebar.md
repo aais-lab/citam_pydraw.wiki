@@ -26,7 +26,7 @@
 - [[getInfo]]
 
 Window
-- [Home]([[Home]])
+- [[size]]
 - [[title]]
 - [[background]]
 
