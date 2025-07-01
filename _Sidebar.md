@@ -9,7 +9,7 @@
 # UserGuide
 **[[OverView]]**
 
-## Class & Method
+### Class & Method
 [[Window]]
 
 [[Point]]
@@ -26,13 +26,12 @@
 
 [[Music]]
 
-**Variables**
+### Variables
 
 マウス
 
 キーボード
 
-**Setting**
+## Setting
 
-***
-## Developer Guide
+# Developer Guide
