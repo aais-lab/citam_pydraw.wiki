@@ -1,5 +1,5 @@
 
-# 図形描画ライブラリ　Introduction Programing library(citam_pydraw)
+# 図形描画ライブラリ　citam_pydraw
 
 # Overview
 
