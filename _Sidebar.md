@@ -8,7 +8,7 @@
 # UserGuide
 **[[OverView]]**
 
-### Class & Method
+### Class
 [[Window]]
 ***
 [[Point]]
@@ -31,6 +31,12 @@
 ***
 [[Music]]
 ***
+
+### Figure Method
+[[fill]]
+
+[[noFill]]
+
 ### Variables
 [[Mouse]]
 
