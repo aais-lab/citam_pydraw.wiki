@@ -21,18 +21,55 @@
 - [[Image]]
 - [[Music]]
 
-### Figure Method
+### Method
+共通
+- [[getInfo]]
+
+Window
+- [[size]]
+- [[title]]
+- [[background]]
+
+Figure
 - [[fill]]
 - [[noFill]]
+- [[outlineFill]]
+- [[noOutline]]
+- [[outlineWidth]]
+- [[outlineStyle]]
+- [[lineWeight]]
+- [[changeBasePoint]]
+- [[rotate]]
+- [[delete]]
 
-### Variables
+Text
+- [[font]]
+- [[fill]]
+- [[changeBasePoint]]
+- [[rotate]]
+- [[delete]]
+
+Image
+- [[changeAncker]]
+- [[rotate]]
+- [[show]]
+- [[delete]]
+
+Music
+- [[play]]
+- [[stop]]
+
+### GetVariables
 - [[Mouse]]
 - [[Keyboard]]
+- [[Date & Time]]
 
 ### Setting
 - [[animationSpeed]]
-
+- [[windowMaxSize]]
 - [[ColorMode]]
+- [[avairableColors]]
+- [[avairableFonts]]
 
 ***
 # Developer Guide
