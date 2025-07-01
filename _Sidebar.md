@@ -6,3 +6,5 @@
 
 [[Installation (~v1.5.6)]]
 ***
+
+### Class & Method
