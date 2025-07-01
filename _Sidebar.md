@@ -21,9 +21,12 @@
 - [[Image]]
 - [[Music]]
 
-### Method
+### Function & Method
 共通
+- [[color]]
 - [[getInfo]]
+- [[clear]]
+- [[stop]]
 
 Window
 - [[size]]
@@ -59,17 +62,44 @@ Music
 - [[play]]
 - [[stop]]
 
-### GetVariables
+### Variables
 - [[Mouse]]
 - [[Keyboard]]
 - [[Date & Time]]
 
 ### Setting
+Run & Events
+- [[@animation]]
+- [[@mouseMoves]]
+- [[@mouseDragged]]
+- [[@mousePress]]
+- [[@mouseRelease]]
+- [[@keyPress]]
+- [[@keyRelease]]
+
+Setting Change
 - [[animationSpeed]]
 - [[windowMaxSize]]
-- [[ColorMode]]
-- [[avairableColors]]
-- [[avairableFonts]]
+  - [[MAX_WIDTH]]
+  - [[MAX_HEIGHT]]
+- [[colorMode]]
+  - [[COLOR_MODE]]
+
+Chack Available
+- [[availableColors]]
+- [[availableFonts]]
+
+### Error
+- [[ColorError]]
+- [[ShapeError]]
+- [[FontError]]
+- [[ColorError]]
+- [[FileTypeError]]
+- [[BackgroundException]]
+- [[NotFoundFunction]]
+- [[LoadingException]]
+- [[EnvironmentException]]
+- [[ProcessingIsLaggy]]
 
 ***
 # Developer Guide
