@@ -9,42 +9,30 @@
 **[[OverView]]**
 
 ### Class
-[[Window]]
-
-[[Point]]
-
-[[Line]]
-
-[[Triangle]]
-
-[[Rectangle]]
-
-[[Quad]]
-
-[[Ellipse]]
-
-[[Arc]]
-
-[[Text]]
-
-[[Image]]
-
-[[Music]]
+- [[Window]]
+- [[Point]]
+- [[Line]]
+- [[Triangle]]
+- [[Rectangle]]
+- [[Quad]]
+- [[Ellipse]]
+- [[Arc]]
+- [[Text]]
+- [[Image]]
+- [[Music]]
 
 ### Figure Method
-[[fill]]
-
-[[noFill]]
+- [[fill]]
+- [[noFill]]
 
 ### Variables
-[[Mouse]]
-
-[[Keyboard]]
+- [[Mouse]]
+- [[Keyboard]]
 
 ### Setting
-[[animationSpeed]]
+- [[animationSpeed]]
 
-[[ColorMode]]
+- [[ColorMode]]
 
 ***
 # Developer Guide
