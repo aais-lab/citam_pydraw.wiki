@@ -26,7 +26,7 @@ tkinterのWrapperで、[Processing](https://processing.org/)ライクに動作�
 
 ```python
 
-from IP import *
+from citam_pydraw import *
 
 # ウィンドウの生成
 window = Window(width=400, height=400, backgroundcolor=color(255,255,255))
