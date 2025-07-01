@@ -2,7 +2,7 @@
 
 ***
 ### Installation
-[[Installation]]
+[[Installation (v2.0~)]]
 
-[[Installation]]
+[[Installation (~v1.5.6)]]
 ***
