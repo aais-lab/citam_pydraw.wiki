@@ -1,6 +1,6 @@
 # [[Home]]
 
-# UserGuide
+# Users Guide
 **[[OverView]]**
 
 **[[クイックスタートガイド]]**
@@ -103,7 +103,7 @@ Chack Available
 - [[ProcessingIsLaggy]]
 
 ***
-# Developer Guide
+# Developers Guide
 ### 概要
 - [[Target User]]
 - [[Why dev citam_pydraw?]]
