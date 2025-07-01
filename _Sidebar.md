@@ -26,9 +26,9 @@
 - [[getInfo]]
 
 Window
-- [[size]]
-- [[title]]
-- [[background]]
+- [[Window.size]]
+- [[Window.title]]
+- [[Window.background]]
 
 Figure
 - [[fill]]
