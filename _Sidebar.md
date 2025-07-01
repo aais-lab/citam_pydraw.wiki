@@ -10,7 +10,7 @@
 
 ### Class
 [[Window]]
-***
+
 [[Point]]
 
 [[Line]]
@@ -24,13 +24,12 @@
 [[Ellipse]]
 
 [[Arc]]
-***
+
 [[Text]]
-***
+
 [[Image]]
-***
+
 [[Music]]
-***
 
 ### Figure Method
 [[fill]]
@@ -41,8 +40,11 @@
 [[Mouse]]
 
 [[Keyboard]]
+
 ### Setting
 [[animationSpeed]]
 
 [[ColorMode]]
+
+***
 # Developer Guide
