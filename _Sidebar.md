@@ -8,3 +8,7 @@
 ***
 
 ### Class & Method
+
+
+***
+### Developer Guide
