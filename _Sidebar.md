@@ -1,8 +1,9 @@
-[[Home]]
-
-v2.0
+# [[Home]]
 
 ***
 
-v2.0以前
-- [[Installation]]
+# Installation
+[[Installation]]
+[[Installation]]
+
+***
