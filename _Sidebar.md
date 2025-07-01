@@ -1,21 +1,16 @@
-##  [[Home]]
+# [[Home]]
 
 ***
-## Installation
+# Installation
 [[Installation (v2.0~)]]
 
 [[Installation (~v1.5.6)]]
 ***
-## UserGuide
+# UserGuide
 **[[OverView]]**
 
-**Class & Method**
-
-ウィンドウ
-
+## Class & Method
 [[Window]]
-
-図形
 
 [[Point]]
 [[Line]]
@@ -25,15 +20,10 @@
 [[Ellipse]]
 [[Arc]]
 
-文字
-
 [[Text]]
-
-画像
 
 [[Image]]
 
-音楽
 [[Music]]
 
 **Variables**
