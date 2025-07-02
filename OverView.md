@@ -5,20 +5,16 @@ tkinterのWrapperで、[Processing](https://processing.org/)ライクに動作�
 
 千葉工業大学 先進工学部 知能メディア工学科の第2セメスター「プログラミング言語基礎」及び第3セメスター「プロジェクト1」において使用される、Pythonの図形描画ライブラリです。
 
-## Main Function
-citam_pydrawがサポートする範囲は以下のとおりです。
-- 基本的な図形の描画
-  - 直線
-  - 三角形
-  - 四角形（正方形、任意の四角形）
-  - 楕円
-  - 点
-  - 円弧
-- 文字表示
-- 画像の表示
-- 音楽ファイルの再生
-- 任意の図形等のアニメーション表示
-- マウス、キーボードのイベントで描画
+## 主要な機能
+citam_pydrawは、Pythonで実装されたビジュアルプログラミングライブラリです。
+
+*シンプルな図形の描画：直線や円、四角形などの基本的な図形を簡単な指定で描画することができます。*
+
+*画像の表示：PNG画像、JPEG画像を簡単にキャンバス内に描画することができます。*
+
+*音楽の再生：音楽ファイルを簡単に読み込み、再生することができます。MacOSのみ対応です。*
+
+*柔軟なイベントハンドリング：マウス操作やキーボード入力といったイベントに簡単に反応するアプリケーションを作成できます。*
 
 ## Installation
 
@@ -28,55 +24,40 @@ citam_pydrawがサポートする範囲は以下のとおりです。
 
 PyPIに登録し、`pip install citam_pydraw`で導入可能なのはv2.0以降です。それ以前のバージョンはGitHubから`clone`もしくはダウンロードし、ローカル環境に導入する必要があります。
 
-## Basic Usage
+## このマニュアルの構成
+このwikiにはいくつかのセクションとマニュアルが含まれますが、ここでは**Users Guide**について扱います。
+
+Users Guideは、citam_pydrawを活用するための情報を提供します。
+
+- **[[クイックスタートガイド]]**：すぐにコードを書いて試したい方向けの簡単なチュートリアルです。
+- **Installation**：インストールの方法や、インストール時の既知の問題について説明します。
+- **Reference**：citam_pydrawで使用できる機能について詳細に解説します。
+  - **Class**：クラスの機能と対応するメソッドの概要
+  - **Function & Method**：呼び出し可能な関数と、クラスないメソッドの詳細
+  - **Variables**：アクセス可能な変数や定数の詳細
+  - **Setting**：イベントハンドラを設定するためのデコレータと、設定を変更/確認するための関数や定数の詳細
+- **Error Handling**：送出される可能性があるエラーとその詳細
+
+## Sample Code
 
 ```python
 
 # v2.0以降
-from citam_pydraw import *
+import citam_pydraw as cp
 
 # v2.0以前
-# from IP import *
+# import IP as cp
 
 # ウィンドウの生成
-window = Window(width=400, height=400, backgroundcolor=color(255,255,255))
-window.title("図形の描画")
+window = cp.Window(width=400, height=400)
+window.background(color(255,255,255)).title("図形の描画")
 
 # 点の描画
-Point(x=100, y=100, size=5)
+cp.Point(x=100, y=100, size=5)
 
 # 直線の描画
-line = Line(startX=150, startY=150, endX=180, endY=180)
+line = cp.Line(startX=150, startY=150, endX=180, endY=180)
 line.lineWeight(lineWeight=5)
-
-# 三角形の描画
-triangle = Triangle(200,200,250,250,150,250)
-triangle.outlineWidth(5)
-triangle.noFill()
-
-# 正方形の描画
-rectangle = Rectangle(5,300,50,80)
-rectangle.outlineFill(color(255,0,0))
-rectangle.outlineWidth(5)
-rectangle.noFill()
-
-# 任意の四角形の描画
-quad = Quad(100,300,150,270,200,300,150,350)
-quad.outlineFill(color(255,0,0))
-quad.outlineWidth(5)
-quad.noFill()
-
-# 楕円の描画
-ellipse = Ellipse(300,100,80,50)
-ellipse.outlineFill(color(255,0,0))
-ellipse.outlineWidth(5)
-ellipse.fill(color(0,0,255))
-
-# 円弧・扇形の描画
-arc = Arc(100,100,180,180,90,90)
-arc.outlineFill(color(255,0,0))
-arc.noOutline()
-arc.fill(color(0,255,0))
 
 # ウィンドウの表示
 window.show()
