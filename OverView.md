@@ -19,7 +19,7 @@ tkinterのWrapperで、[Processing](https://processing.org/)ライクに動作�
 
 ## Installation
 
-インストールガイドが掲載されるセクションです。
+インストールガイドは次のページをご覧ください。
 - v2.0以降：[[Installation (v2.0~)]]
 - v2.0以前：[[Installation (~v1.5.6)]]
 
