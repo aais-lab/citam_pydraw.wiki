@@ -26,6 +26,7 @@
 
 ### Function & Method
 - [[関数・メソッドガイド]]
+
 共通
 - [[color]]
 - [[getInfo]]
