@@ -3,7 +3,7 @@ tkinterのWrapperで、[Processing](https://processing.org/)ライクに動作�
 
 簡単な直線、多角形、楕円などの基本的な図形の描画、文字、画像の表示、音楽の再生、アニメーション表示が簡単な指定で可能です。
 
-# Main Function
+## Main Function
 
 - 基本的な図形の描画
   - 直線
@@ -17,7 +17,15 @@ tkinterのWrapperで、[Processing](https://processing.org/)ライクに動作�
 - 音楽ファイルの再生
 - 任意の図形等のアニメーション表示
 
-# Basic Usage
+## Installation
+
+インストールガイドが掲載されるセクションです。
+- v2.0以降：[[Installation (v2.0~)]]
+- v2.0以前：[[Installation (~v1.5.6)]]
+
+PyPIに登録し、`pip install citam_pydraw`で導入可能なのはv2.0以降です。それ以前のバージョンはGitHubから`clone`もしくはダウンロードし、ローカル環境に導入する必要があります。
+
+## Basic Usage
 
 ```python
 
