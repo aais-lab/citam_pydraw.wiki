@@ -5,10 +5,11 @@
 
 **[[クイックスタートガイド]]**
 
-### Installation
+## Installation
 - [[Installation (v2.0~)]]
 - [[Installation (~v1.5.6)]]
 
+## Reference
 ### Class
 - [[Window]]
 - [[Point]]
@@ -90,7 +91,7 @@ Chack Available
 - [[availableColors]]
 - [[availableFonts]]
 
-### Error
+## Error Handling
 - [[ColorError]]
 - [[ShapeError]]
 - [[FontError]]
