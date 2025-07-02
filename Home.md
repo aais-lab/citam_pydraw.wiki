@@ -21,12 +21,10 @@ citam_pydrawを使う人向けのドキュメントです。
 
 - [[OverView]]
 - [[クイックスタートガイド]]
-
-- Installation
+- **Installation**
   - [[Installation (v2.0~)]]
   - [[Installation (~v1.5.6)]]
-
-- Reference
+- **Reference**
   - Class
     - [[Window]]
     - [[Point]]
