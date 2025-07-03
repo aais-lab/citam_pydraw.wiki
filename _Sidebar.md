@@ -8,7 +8,7 @@
 ## Installation
 - [[Installation (v2.0~)]]
 - [[Installation (~v1.5.6)]]
-- [[推奨するPython環境構築]]
+- [[学科推奨のPython環境構築]]
 
 ## Reference
 ### Class
