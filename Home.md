@@ -24,6 +24,7 @@ GUIアプリケーションにおけるウィンドウ作成、図形描画、�
 - **Installation**
   - [[Installation (v2.0~)]]
   - [[Installation (~v1.5.6)]]
+  - [[学科推奨のPython環境構築]]
 - **Reference**
   - Class
     - [[Window]]
