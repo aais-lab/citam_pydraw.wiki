@@ -110,6 +110,8 @@ Chack Available
 - [[EnvironmentException]]
 - [[ProcessingIsLaggy]]
 
+## よくある現象と対処法
+
 ***
 # Developers Guide
 ### 概要
