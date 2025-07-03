@@ -27,6 +27,7 @@ GUIアプリケーションにおけるウィンドウ作成、図形描画、�
   - [[学科推奨のPython環境構築]]
 - **Reference**
   - Class
+    - [[クラスリファレンスガイド]]
     - [[Window]]
     - [[Point]]
     - [[Line]]
@@ -39,6 +40,7 @@ GUIアプリケーションにおけるウィンドウ作成、図形描画、�
     - [[Image]]
     - [[Music]]
   - Function & Method
+    - [[関数・メソッドガイド]]
     - 共通
       - [[color]]
       - [[getInfo]]
@@ -74,11 +76,13 @@ GUIアプリケーションにおけるウィンドウ作成、図形描画、�
       - [[play]]
       - [[stop]]
   - Variables
+    - [[変数アクセスガイド]]
     - [[Mouse]]
     - [[Keyboard]]
     - [[Date & Time]]
   - Setting
     - Run & Events
+      - [[イベントハンドリングガイド]]
       - [[@animation]]
       - [[@mouseMoves]]
       - [[@mouseDragged]]
@@ -97,6 +101,7 @@ GUIアプリケーションにおけるウィンドウ作成、図形描画、�
       - [[availableColors]]
       - [[availableFonts]]
 - **Error Handling**
+  - [[エラーハンドリングガイド]]
   - [[ColorError]]
   - [[ShapeError]]
   - [[FontError]]
@@ -107,7 +112,8 @@ GUIアプリケーションにおけるウィンドウ作成、図形描画、�
   - [[LoadingException]]
   - [[EnvironmentException]]
   - [[ProcessingIsLaggy]]
-
+- **よくある現象と対処法**
+  - [[準備中…]]
 ## Developers Guide
 **citam_pydraw**の保守管理を行う人向けの、環境構築やコーディング規約などの開発ガイドを示しています。
 - 概要
