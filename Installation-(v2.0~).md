@@ -47,9 +47,12 @@ MacBook等のローカル環境に環境構築をしたくない場合、Docker�
 
 # 既知の環境構築トラブル
 
-## Python 3.10系を使用している場合
+## ウィンドウが黒く表示される場合
 
-tkinter8.5がデフォルトで入っているようですが、[Pythonとtcl/tkの対応問題](https://www.python.org/download/mac/tcltk/)によって実行時にウィンドウが黒く表示される不具合が発生します。
+特にPython 3.10系を使用している場合にしばしば起きる問題です。
+現在時点(2025/07/03)では、他のバージョンでは確認されていません。
+
+Python3.10系には、tkinter8.5がデフォルトで入っているようですが、[Pythonとtcl/tkの対応問題](https://www.python.org/download/mac/tcltk/)によって実行時にウィンドウが黒く表示される不具合が発生します。（この問題に対する公式の対応は3.11系で完了しています。）
 
 ```bash
 import tkinter
