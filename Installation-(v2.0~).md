@@ -40,7 +40,7 @@ MacBook等のローカル環境に環境構築をしたくない場合、Docker�
 
 # インストール方法
 
-1. `pip install citam_pydraw`
+1. `pip install citam_pydraw` 
 2. Successfully installed citam_pydraw-2.x.xと表示されれば導入完了
 
 # 既知の環境構築トラブル
