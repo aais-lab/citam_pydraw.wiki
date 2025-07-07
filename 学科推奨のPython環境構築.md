@@ -6,3 +6,17 @@
 - 環境に由来するバグや動作不良の軽減
 - 統一環境によるエラー対応の簡単
 
+# 推奨環境
+Homebrew + pyenv環境で、VSCodeをエディタとして利用することを推奨します。
+- Homebrew
+  - 環境構築時の最新
+  - 管理下にpython-tk、pyenv、VSCodeを持つ
+- PyEnv
+  - Python 3.11.5以上を導入する
+- VSCode
+  - 公式サイトからではなくHomebrewで導入する
+  - Python拡張機能をインストールして実行可能にする
+
+# 自動環境構築
+簡便に推奨環境を構築するためのサポートとして以下の環境をGitHubで公開しています。
+- [自動ローカル環境構築用スクリプト](https://github.com/aais-lab/LocalEnv_python.git)
