@@ -59,3 +59,15 @@ eval "$(/opt/homebrew/bin/brew shellenv)"
 ```bash
 brew -v
 ```
+## 2. python-tkとpyenvの導入
+導入したばかりのbrewコマンドを使っていきましょう。
+***
+python-tkはこの後導入するPythonのバージョンに合わせる必要があります。
+citam_pydrawが対応している動作確認済みバージョンは3.10系、3.11系、3.12系です。
+
+次のコマンドを実行して、任意のPython-tkとpyenvをインストールしてください。
+```bash
+brew install pythontk@3.x pyenv
+```
+
+***
