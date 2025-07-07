@@ -21,3 +21,8 @@ Homebrew + pyenv環境で、VSCodeをエディタとして利用することを�
 簡便に推奨環境を構築するためのサポートとして以下の環境をGitHubで公開しています。
 - [自動ローカル環境構築用スクリプト PythonEnv_local](https://github.com/aais-lab/PythonEnv_local)
 - [Docker環境構築用スクリプト PythonEnv_docker](https://github.com/aais-lab/PythonEnv_docker)
+
+これらのリポジトリにあるスクリプトを利用した場合、citam_pydrawも自動的に導入されます。
+
+また、.commandというMacOS系のスクリプトファイルを利用しているため、Macでのみ使用可能です。
+他のOSを使用する場合やカスタマイズする場合は**手動環境構築**を参照してください。
