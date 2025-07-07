@@ -19,4 +19,4 @@ Homebrew + pyenv環境で、VSCodeをエディタとして利用することを�
 
 # 自動環境構築
 簡便に推奨環境を構築するためのサポートとして以下の環境をGitHubで公開しています。
-- [自動ローカル環境構築用スクリプト](https://github.com/aais-lab/LocalEnv_python.git)
+- [自動ローカル環境構築用スクリプト PythonEnv_local](https://github.com/aais-lab/PythonEnv_local)
