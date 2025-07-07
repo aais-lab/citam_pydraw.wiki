@@ -28,4 +28,34 @@ Homebrew + pyenv環境で、VSCodeをエディタとして利用することを�
 他のOSを使用する場合やカスタマイズする場合は**手動環境構築**を参照してください。
 
 # 手動環境構築
-## 1. Homebrew
+M1以降のMacでの導入を仮定して環境構築手順を示します。
+## 1. Homebrewのインストールと環境設定
+[Homebrew](https://brew.sh/ja/)はMacOSもしくはLinux用のパッケージ管理ソフトウェアです。
+***
+以下のコマンドをターミナルにコピー&ペーストして、Returnキーを押下して実行してください。Homebrewが導入されます。
+```bash
+/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
+```
+実行中に`Password:`と表示された場合、パスワードの入力を要求されていますので、入力してください。
+
+入力すると`Press RETURN/ENTER to continue or any other key to abort:`と表示されるのでReturnキーを押してください。
+
+***
+
+しばらくすると導入が完了し、次のようなフォルダパスを含む文字列が表示されます。
+```bash
+echo 'eval "$(/opt/homebrew/bin/brew shellenv)"' >> /Users/xxx/.zprofile
+eval "$(/opt/homebrew/bin/brew shellenv)"
+```
+`/Users/xxx/.zprofile`の部分は個々で異なるので、自分のターミナルに表示されたものを実行してください。
+
+> .zprofile（という設定用のファイル）に書き込む必要があるのですが、存在しない場合もあります。
+> 念の為、次のコマンドを実行してから、ターミナルに表示されたコマンドを実行した方が安全です。
+> ```bash
+> touch ~/.zprofile
+> ```
+***
+次のコマンドを実行し、バージョンが表示されれば、Homebrewの導入は完了です！
+```bash
+brew -v
+```
