@@ -7,6 +7,8 @@
 - 統一環境によるエラー対応の簡単
 
 # 推奨環境
+知能メディア工学科ではMacを推奨PCとしています。
+
 Homebrew + pyenv環境で、VSCodeをエディタとして利用することを推奨します。
 - Homebrew
   - 環境構築時の最新
@@ -65,9 +67,71 @@ brew -v
 python-tkはこの後導入するPythonのバージョンに合わせる必要があります。
 citam_pydrawが対応している動作確認済みバージョンは3.10系、3.11系、3.12系です。
 
-次のコマンドを実行して、任意のPython-tkとpyenvをインストールしてください。
+次のコマンドを実行して、任意のPython-tkとpyenv、xzをインストールしてください。
 ```bash
-brew install pythontk@3.x pyenv
+brew install pythontk@3.x pyenv xz
 ```
+> 例えば、Python 3.11.5をインストールしたい場合は次のようになります。
+> ```bash
+> brew install pythontk@3.11 pyenv xz
+> ```
 
 ***
+インストールが終わったら環境変数を設定する必要があります。
+> brewのインストール時とは異なる`.zshrc`というファイルに書き込む必要がありますが、こちらもない場合があります。
+> 念の為、次のコマンドを実行してから、ターミナルに表示されたコマンドを実行した方が安全です。
+> ```bash
+> touch ~/.zshrc
+> ```
+次のコマンドを1行ずつ実行しましょう。何も出力されませんが、それで正常です。
+```bash
+echo 'export PYENV_ROOT="$HOME/.pyenv"' >> ~/.zshrc
+echo 'export PATH="$PYENV_ROOT/bin:$PYENV_ROOT/shims:$PATH"' >> ~/.zshrc
+echo 'eval "$(pyenv init -)"' >> ~/.zshrc
+source ~/.zshrc
+```
+***
+次のコマンドを実行し、バージョンが表示されれば、pyenvの導入は完了です！
+```bash
+pyenv -v
+```
+## 3. Pythonの導入
+pyenvを使ってPythonをインストールしましょう。
+***
+インストールすることのできるPythonのバージョンは次のコマンドで確認できます。
+```bash
+pyenv install --list
+```
+***
+いよいよPython本体を導入しましょう。
+
+citam_pydrawが対応している動作確認済みバージョンは3.10系、3.11系、3.12系です。
+
+次のコマンドを導入したいバージョンに合わせて変更し、実行してください。
+```bash
+pyenv install 3.xx.x
+```
+> 例えば、Python 3.11.5を導入する場合は次のようになります。
+> ```bash
+> pyenv install 3.11.5
+> ```
+インストールにはしばらく時間がかかります。
+***
+インストールが完了したら次のコマンドを実行してみてください。
+行頭に*がついているものが現在アクティブなバージョンです。
+```bash
+pyenv versions
+```
+> アクティブバージョンを切り替えるためには次のコマンドを実行します。
+> ```bash
+> pyenv global 3.xx.x
+> ```
+***
+次のコマンドを実行し、バージョンが表示されれば、Pythonの導入は完了です！Vが大文字であることに注意してください。
+```bash
+python -V
+```
+***
+これで環境の導入は完了です！
+
+続けてcitam_pydrawをインストールする場合は[[Installation (v2.0~)]]をご覧ください。
