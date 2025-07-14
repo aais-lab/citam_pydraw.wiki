@@ -1,20 +1,22 @@
 **Window**は、GUI アプリケーションの基盤となるメインウィンドウを管理するクラスです。
 ウィンドウのサイズ、タイトル、背景色などを設定し、アプリケーションの表示を制御します。
 
-***
 
 ## 初期設定（コンストラクタ）
+新しいウィンドウを作成し、初期設定を行います。
 
-**機能**：新しいウィンドウを作成し、初期設定を行います。
+**Syntax**:
+```python
+window = Window(width, height, background) #  -> Windowインスタンス
+```
+**戻り値**：新しく作成されたWindowインスタンス
 
 **引数**：
 | name | type | | 概要 | default |
 |:------|:---|:----|:-----|:----|
-| width | int | 任意 | ウィンドウの幅 (ピクセル単位) | 500 |
-| height | int | 任意 | ウィンドウの高さ (ピクセル単位) | 500 |
-| backgraound | str | 任意 | ウィンドウの背景色 | 'white' |
-
-**戻り値**：新しく作成されたWindowインスタンス
+| _width_ | int | 任意 | ウィンドウの幅 (ピクセル単位) | 500 |
+| _height_| int | 任意 | ウィンドウの高さ (ピクセル単位) | 500 |
+| _backgraound_ | str | 任意 | ウィンドウの背景色 | 'white' |
 
 **Note**：
 
@@ -27,6 +29,49 @@
 | [[MAX_HEIGHT]] | 700 |
 
 上限値を変更するには[[windowMaxSize]]関数を使用してください。
-***
+
 
 ## 関数（メソッド）
+***
+### size
+すでに宣言されたWindowインスタンスの`width`および`height`を変更します。
+
+Syntax:
+```python
+window.size(width, height) # -> 変更されたWindowインスタンス
+```
+戻り値：変更されたWindowインスタンス
+
+引数：
+| name | type | | 概要 | default |
+|:------|:---|:----|:-----|:----|
+| width | int | 必須 | ウィンドウの幅 (ピクセル単位) | |
+| height | int | 必須 | ウィンドウの高さ (ピクセル単位) | |
+
+Note:
+
+コンストラクタと同様指定されたウィンドウサイズが上限値 ([[MAX_WIDTH]], [[MAX_HEIGHT]]) を超える場合、ValueError が発生します。
+
+[[MAX_WIDTH]], [[MAX_HEIGHT]]の初期値は次のとおりです。
+| val | default |
+|:--- |:--------|
+| [[MAX_WIDTH]] | 1000 |
+| [[MAX_HEIGHT]] | 700 |
+
+上限値を変更するには[[windowMaxSize]]関数を使用してください。
+***
+### title
+すでに宣言されたWindowインスタンスに、Windowのタイトルを設定します。
+
+`title`メソッドを使用しない場合、Windowのタイトルは「tk」です。
+
+Syntax:
+```python
+window.title(title) # -> 変更されたWindowインスタンス
+```
+戻り値：変更されたWindowインスタンス
+
+引数：
+| name | type | | 概要 | default |
+|:------|:---|:----|:-----|:----|
+| title | str | 必須 | Windowのタイトル | |
