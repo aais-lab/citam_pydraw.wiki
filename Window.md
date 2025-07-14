@@ -16,7 +16,7 @@
 
 **戻り値**：新しく作成されたWindowインスタンス
 
-**note**：
+**Note**：
 
 指定されたウィンドウサイズが上限値 ([[MAX_WIDTH]], [[MAX_HEIGHT]]) を超える場合、ValueError が発生します。
 
