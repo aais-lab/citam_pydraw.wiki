@@ -75,3 +75,24 @@ window.title(title) # -> 変更されたWindowインスタンス
 | name | type | | 概要 | default |
 |:------|:---|:----|:-----|:----|
 | title | str | 必須 | Windowのタイトル | |
+***
+### background
+すでに宣言されたWindowインスタンスの背景色を変更します。
+
+`background`メソッドを使用しない場合、Windowの背景色は`White(#FFFFFF)`です。
+
+Syntax:
+```python
+window.background(background) # -> 変更されたWindowインスタンス
+```
+戻り値：変更されたWindowインスタンス
+
+引数：
+| name | type | | 概要 | default |
+|:------|:---|:----|:-----|:----|
+| background | str | 必須 | 背景色 | |
+
+Note:
+
+背景色として使用できるのは色名(white,redなど)、カラーコード(#FFFFFF,#000000など)、[[color]]関数です。
+
