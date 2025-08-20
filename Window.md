@@ -96,3 +96,32 @@ Note:
 
 背景色として使用できるのは色名(white,redなど)、カラーコード(#FFFFFF,#000000など)、[[color]]関数です。
 
+使用可能な色名は[[availableColors]]関数で確認できます。
+
+***
+### getInfo
+
+呼び出されたWindowインスタンスに設定されている情報を出力します。
+
+Syntax:
+```python
+window.getInfo() # -> Windowインスタンスに設定されている情報(dict)
+```
+戻り値：Windowインスタンスに設定されている情報(dict)
+
+引数：なし
+
+***
+### show
+
+このメソッドが呼び出されるまでに実行された、画像や文字の描画、イベント処理等による変更を反映したウィンドウを画面に表示します。
+
+Syntax:
+```python
+window.show() # -> None
+```
+戻り値：None
+
+引数：なし
+
+Note:
