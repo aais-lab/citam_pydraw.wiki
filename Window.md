@@ -123,5 +123,3 @@ window.show() # -> None
 戻り値：None
 
 引数：なし
-
-Note:
