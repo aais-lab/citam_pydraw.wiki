@@ -157,6 +157,10 @@ window.getInfo() # -> Windowインスタンスに設定されている情報(dic
 
 引数：なし
 
+Note:
+
+
+
 ***
 ### show
 
