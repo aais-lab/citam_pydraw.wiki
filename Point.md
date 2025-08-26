@@ -47,7 +47,7 @@ Note:
 
 Syntax:
 ```python
-Point.noFill() # -> 変更されたPointインスタンス
+point.noFill() # -> 変更されたPointインスタンス
 ```
 戻り値：変更されたPointインスタンス
 
@@ -68,14 +68,15 @@ Note：
 
 Syntax:
 ```python
-Point.changeBasePoint(base_x, base_y) # -> 変更されたPointインスタンス
+point.changeBasePoint(base_x, base_y) # -> 変更されたPointインスタンス
 ```
 戻り値：変更されたPointインスタンス
 
 引数：
 | name | type | | 概要 | default |
 |:------|:---|:----|:-----|:----|
-| base_x | int, float | 必須 | 回転の中心に設定する | |
+| base_x | int, float | 必須 | 回転の中心に設定する座標点のx座標 | |
+| base_y | int, float | 必須 | 回転の中心に設定する座標点のy座標 | |
 
 ***
 ### rotate
