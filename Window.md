@@ -30,6 +30,15 @@ window = Window(width, height, background) #  -> Windowインスタンス
 
 上限値を変更するには[[windowMaxSize]]関数を使用してください。
 
+**Sample**：
+```python
+import citam_pydraw as cd
+
+window = cd.Window(200,200)
+window.show()
+
+```
+<img width="312" height="340" alt="スクリーンショット 2025-08-26 19 28 32" src="https://github.com/user-attachments/assets/84f36f55-4223-474e-9659-0d09000aea8b" />
 
 ## 関数（メソッド）
 ***
@@ -59,6 +68,19 @@ Note:
 | [[MAX_HEIGHT]] | 700 |
 
 上限値を変更するには[[windowMaxSize]]関数を使用してください。
+
+Sample:
+```python
+import citam_pydraw as cd
+
+window = cd.Window(200,200)
+window.size(500,200)
+
+window.show()
+
+```
+<img width="612" height="340" alt="スクリーンショット 2025-08-26 19 30 57" src="https://github.com/user-attachments/assets/71f6d592-265e-465b-82dd-6198beb565f5" />
+
 ***
 ### title
 すでに宣言されたWindowインスタンスに、Windowのタイトルを設定します。
@@ -75,6 +97,18 @@ window.title(title) # -> 変更されたWindowインスタンス
 | name | type | | 概要 | default |
 |:------|:---|:----|:-----|:----|
 | title | str | 必須 | Windowのタイトル | |
+
+Sample:
+```python
+import citam_pydraw as cd
+
+window = cd.Window(200,200)
+window.title("sample")
+
+window.show()
+```
+<img width="312" height="340" alt="スクリーンショット 2025-08-26 19 37 48" src="https://github.com/user-attachments/assets/ea0260b4-a600-4df1-a54f-e84387b7a523" />
+
 ***
 ### background
 すでに宣言されたWindowインスタンスの背景色を変更します。
@@ -97,6 +131,18 @@ Note:
 背景色として使用できるのは色名(white,redなど)、カラーコード(#FFFFFF,#000000など)、[[color]]関数です。
 
 使用可能な色名は[[availableColors]]関数で確認できます。
+
+Sample:
+```python
+import citam_pydraw as cd
+
+window = cd.Window(200,200)
+window.background("blue")
+
+window.show()
+
+```
+<img width="312" height="340" alt="スクリーンショット 2025-08-26 19 39 03" src="https://github.com/user-attachments/assets/9695ce20-c24b-45db-a627-a5e0f3ca061a" />
 
 ***
 ### getInfo
@@ -123,3 +169,7 @@ window.show() # -> None
 戻り値：None
 
 引数：なし
+
+Note:
+
+`show`メソッドを実行するまで、ディスプレイにはGUIアプリケーションは表示されません。
