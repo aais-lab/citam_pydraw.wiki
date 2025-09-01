@@ -32,6 +32,7 @@ window = Window(width, height, background) #  -> Windowインスタンス
 
 **Sample**：
 ```python
+# 200x200の白紙ウィンドウを表示するサンプル
 import citam_pydraw as cd
 
 window = cd.Window(200,200)
@@ -71,6 +72,7 @@ Note:
 
 Sample:
 ```python
+# ウィンドウサイズを500x200に変更
 import citam_pydraw as cd
 
 window = cd.Window(200,200)
@@ -100,6 +102,7 @@ window.title(title) # -> 変更されたWindowインスタンス
 
 Sample:
 ```python
+# ウィンドウ名をSampleに変更
 import citam_pydraw as cd
 
 window = cd.Window(200,200)
@@ -134,6 +137,7 @@ Note:
 
 Sample:
 ```python
+# ウィンドウの背景色を青に変更
 import citam_pydraw as cd
 
 window = cd.Window(200,200)
@@ -158,8 +162,26 @@ window.getInfo() # -> Windowインスタンスに設定されている情報(dic
 引数：なし
 
 Note:
+それぞれのクラスにおいて固有の情報が返却されます。
 
+Windowクラスでは`Object(クラス名)``Title(ウィンドウタイトル)``Size(ウィンドウの大きさ)``BackgroundColor(背景色)`です。
 
+Sample:
+```python
+# これまでのサンプルの変更全てを適応
+import citam_pydraw as cd
+
+window = cd.Window(200,200)
+window.size(500, 200)
+window.title("sample")
+window.background("blue")
+
+print(window.getInfo())
+# -> {'Object': 'Window', 'Title': 'sample', 'Size': {'Width': 500, 'Height': 200}, 'BackgroundColor': 'blue'}
+
+window.show()
+```
+<img width="612" height="340" alt="スクリーンショット 2025-09-02 0 32 30" src="https://github.com/user-attachments/assets/9b14a341-99b9-4223-81c6-6c47c668014d" />
 
 ***
 ### show
