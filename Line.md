@@ -280,3 +280,23 @@ line.getInfo() # -> Lineインスタンスに設定されている情報(dict)
 戻り値：Lineインスタンスに設定されている情報(dict)
 
 引数：なし
+
+Sample:
+```python
+import citam_pydraw as cd
+
+window = cd.Window(200, 200)
+window.title("Lineクラス")
+
+line = cd.Line(90, 90, 150, 150, 2)
+
+line.fill("red")
+line.lineWeight(5)
+line.changeBasePoint(200, 200)
+line.rotate(30)
+
+print(line.getInfo())
+# -> {'Object': 'Line', 'FillColor': 'red', 'OutlineFill': 'black', 'OutlineWidth': 1, 'RotationCenter': {'x': 200, 'y': 200}, 'Start': {'x': 159.73720558371173, 'y': 49.737205583711756}, 'End': {'x': 181.69872981077805, 'y': 131.69872981077805}, 'LineWeight': 5}
+window.show()
+```
+<img width="312" height="340" alt="スクリーンショット 2025-09-03 19 44 13" src="https://github.com/user-attachments/assets/e51fba3e-aac8-4f58-9ded-c5452b91984d" />
