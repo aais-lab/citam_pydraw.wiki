@@ -264,3 +264,4 @@ print(point.getInfo())
 
 window.show()
 ```
+<img width="312" height="340" alt="スクリーンショット 2025-09-03 19 45 11" src="https://github.com/user-attachments/assets/d044b420-f831-4f36-9e13-02232c8f4b4a" />
