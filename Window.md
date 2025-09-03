@@ -20,7 +20,9 @@ window = Window(width, height, background) #  -> Windowインスタンス
 
 **Note**：
 
-指定されたウィンドウサイズが上限値 ([[MAX_WIDTH]], [[MAX_HEIGHT]]) を超える場合、ValueError が発生します。
+大きさを指定しない場合、500x500サイズのウィンドウになります。
+
+また、指定されたウィンドウサイズが上限値 ([[MAX_WIDTH]], [[MAX_HEIGHT]]) を超える場合、ValueError が発生します。
 
 [[MAX_WIDTH]], [[MAX_HEIGHT]]の初期値は次のとおりです。
 | val | default |
@@ -36,6 +38,10 @@ window = Window(width, height, background) #  -> Windowインスタンス
 import citam_pydraw as cd
 
 window = cd.Window(200,200)
+
+# デフォルトの値で宣言する場合（500x500）
+# window = cd.Window()
+
 window.show()
 
 ```
