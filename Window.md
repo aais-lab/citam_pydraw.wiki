@@ -81,7 +81,7 @@ Sample:
 # ウィンドウサイズを500x200に変更
 import citam_pydraw as cd
 
-window = cd.Window(200,200)
+window = cd.Window()
 window.size(500,200)
 
 window.show()
