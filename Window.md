@@ -37,7 +37,7 @@ window = Window(width, height, background) #  -> Windowインスタンス
 # 200x200の白紙ウィンドウを表示するサンプル
 import citam_pydraw as cd
 
-window = cd.Window(200,200)
+window = cd.Window(200, 200)
 
 # デフォルトの値で宣言する場合（500x500）
 # window = cd.Window()
@@ -81,8 +81,8 @@ Sample:
 # ウィンドウサイズを500x200に変更
 import citam_pydraw as cd
 
-window = cd.Window()
-window.size(500,200)
+window = cd.Window(200, 200)
+window.size(500, 200)
 
 window.show()
 
@@ -111,7 +111,7 @@ Sample:
 # ウィンドウ名をSampleに変更
 import citam_pydraw as cd
 
-window = cd.Window(200,200)
+window = cd.Window(200, 200)
 window.title("sample")
 
 window.show()
@@ -146,7 +146,7 @@ Sample:
 # ウィンドウの背景色を青に変更
 import citam_pydraw as cd
 
-window = cd.Window(200,200)
+window = cd.Window(200, 200)
 window.background("blue")
 
 window.show()
@@ -177,7 +177,7 @@ Sample:
 # これまでのサンプルの変更全てを適応
 import citam_pydraw as cd
 
-window = cd.Window(200,200)
+window = cd.Window(200, 200)
 window.size(500, 200)
 window.title("sample")
 window.background("blue")
