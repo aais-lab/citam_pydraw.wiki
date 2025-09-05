@@ -208,15 +208,15 @@ window.show()
 
 ***
 ### changeBasePoint
-すでに宣言されたLineインスタンスの回転の中心点となる座標を変更します。
+すでに宣言されたTriangleインスタンスの回転の中心点となる座標を変更します。
 
 `changeBasePoint`メソッドを利用しない場合、回転の中心点は画面上の左上隅`x:0, y:0`となります。
 
 Syntax:
 ```python
-line.changeBasePoint(base_x, base_y) # -> 変更されたLineインスタンス
+triangle.changeBasePoint(base_x, base_y) # -> 変更されたTriangleインスタンス
 ```
-戻り値：変更されたLineインスタンス
+戻り値：変更されたTriangleインスタンス
 
 引数：
 | name | type | | 概要 | default |
@@ -229,30 +229,30 @@ Sample:
 import citam_pydraw as cd
 
 window = cd.Window(200, 200)
-window.title("Lineクラス")
+window.title("Triangleクラス")
 
-line = cd.Line(90, 90, 150, 150, 2)
-print("RotationCenter:", line.getInfo()["RotationCenter"])
+triangle = cd.Triangle(90, 90, 150, 150, 90, 150)
+
+print("RotationCenter:", triangle.getInfo()["RotationCenter"])
 # -> RotationCenter: {'x': 0, 'y': 0}
 
-line.changeBasePoint(200, 200)
-print("RotationCenter:", line.getInfo()["RotationCenter"])
+triangle.changeBasePoint(200, 200)
+print("RotationCenter:", triangle.getInfo()["RotationCenter"])
 # -> RotationCenter: {'x': 200, 'y': 200}
 
 window.show()
 ```
 
-
 ***
 ### rotate
 
-すでに宣言されたLineインスタンスを、初期値である画面上の左上隅`x:0, y:0`もしくは`changeBasePoint`メソッドで設定された座標点を中心として、`rotate`メソッドで指定した角度を内角とみなして回転させます。
+すでに宣言されたTriangleインスタンスを、初期値である画面上の左上隅`x:0, y:0`もしくは`changeBasePoint`メソッドで設定された座標点を中心として、`rotate`メソッドで指定した角度を内角とみなして回転させます。
 
 Syntax:
 ```python
-line.rotate(angle) # -> 変更されたLineインスタンス
+triangle.rotate(angle) # -> 変更されたTriangleインスタンス
 ```
-戻り値：変更されたLineインスタンス
+戻り値：変更されたTriangleインスタンス
 
 引数：
 | name | type | | 概要 | default |
@@ -271,43 +271,43 @@ Sample:
 import citam_pydraw as cd
 
 window = cd.Window(200, 200)
-window.title("Lineクラス")
+window.title("Triangleクラス")
 
-line = cd.Line(90, 90, 150, 150, 2)
-print("RotationCenter:", line.getInfo()["RotationCenter"])
+triangle = cd.Triangle(90, 90, 150, 150, 90, 150)
+print("RotationCenter:", triangle.getInfo()["RotationCenter"])
+# -> RotationCenter: {'x': 0, 'y': 0}
 
-line.rotate(30)
+triangle.rotate(30)
 
 window.show()
 ```
-<img width="312" height="340" alt="スクリーンショット 2025-09-03 17 01 05" src="https://github.com/user-attachments/assets/27ec8d4d-f3ba-40de-8fb1-b7b40ba0c163" />
+<img width="312" height="340" alt="スクリーンショット 2025-09-05 17 51 37" src="https://github.com/user-attachments/assets/e7fc3349-b6cb-41e5-b960-aa3f3f18037f" />
 
 ```python
 # 基準点を右下端に変更して30°回転
 import citam_pydraw as cd
 
 window = cd.Window(200, 200)
-window.title("Lineクラス")
+window.title("Triangleクラス")
 
-line = cd.Line(90, 90, 150, 150, 2)
-line.changeBasePoint(200, 200)
-print("RotationCenter:", line.getInfo()["RotationCenter"])
-
-line.rotate(30)
+triangle = cd.Triangle(90, 90, 150, 150, 90, 150)
+triangle.changeBasePoint(200, 200)
+print("RotationCenter:", triangle.getInfo()["RotationCenter"])
+# -> RotationCenter: {'x': 200, 'y': 200}
+triangle.rotate(30)
 
 window.show()
 ```
-<img width="312" height="340" alt="スクリーンショット 2025-09-03 17 04 24" src="https://github.com/user-attachments/assets/8e08eafd-18a8-4264-8ba0-33f6b7f96494" />
-
+<img width="312" height="340" alt="スクリーンショット 2025-09-05 17 52 25" src="https://github.com/user-attachments/assets/c28e82de-b434-4b35-94b6-1c9e566bdd99" />
 
 ***
 ### delete
 
-すでに宣言されたLineインスタンスを削除します。
+すでに宣言されたTriangleインスタンスを削除します。
 
 Syntax:
 ```python
-line.delete() # -> None
+triangle.delete() # -> None
 ```
 戻り値：なし
 
@@ -315,7 +315,7 @@ line.delete() # -> None
 
 Note:
 
-非表示ではなくインスタンスを削除するため、再描画が必要な場合は再度Lineインスタンスを作成する必要があります。
+非表示ではなくインスタンスを削除するため、再描画が必要な場合は再度Triangleインスタンスを作成する必要があります。
 
 また、`delete`メソッドを使用した後は、削除したインスタンスに対して他のメソッドを使用することはできません。
 
@@ -325,26 +325,25 @@ Sample:
 import citam_pydraw as cd
 
 window = cd.Window(200, 200)
-window.title("Lineクラス")
+window.title("Triangleクラス")
 
-line = cd.Line(90, 90, 150, 150, 2)
-line.delete()
+triangle = cd.Triangle(90, 90, 150, 150, 90, 150)
+triangle.delete()
 
 window.show()
 ```
-
-<img width="312" height="340" alt="スクリーンショット 2025-09-03 17 13 13" src="https://github.com/user-attachments/assets/f1d1f647-5245-4fe8-982d-f516ac4e49b7" />
+<img width="312" height="340" alt="スクリーンショット 2025-09-05 17 54 59" src="https://github.com/user-attachments/assets/47f8e5cf-9632-4a04-94c0-a214de97bd8c" />
 
 ***
 ### getInfo
 
-呼び出されたLineインスタンスに設定されている情報を出力します。
+呼び出されたTriangleインスタンスに設定されている情報を出力します。
 
 Syntax:
 ```python
-line.getInfo() # -> Lineインスタンスに設定されている情報(dict)
+triangle.getInfo() # -> Triangleインスタンスに設定されている情報(dict)
 ```
-戻り値：Lineインスタンスに設定されている情報(dict)
+戻り値：Triangleインスタンスに設定されている情報(dict)
 
 引数：なし
 
@@ -353,17 +352,19 @@ Sample:
 import citam_pydraw as cd
 
 window = cd.Window(200, 200)
-window.title("Lineクラス")
+window.title("Triangleクラス")
 
-line = cd.Line(90, 90, 150, 150, 2)
+triangle = cd.Triangle(90, 90, 150, 150, 90, 150)
+triangle.fill("red")
+triangle.outlineFill("blue")
+triangle.outlineWidth(3)
 
-line.fill("red")
-line.lineWeight(5)
-line.changeBasePoint(200, 200)
-line.rotate(30)
+triangle.changeBasePoint(200, 200)
+triangle.rotate(30)
 
-print(line.getInfo())
-# -> {'Object': 'Line', 'FillColor': 'red', 'OutlineFill': 'black', 'OutlineWidth': 1, 'RotationCenter': {'x': 200, 'y': 200}, 'Start': {'x': 159.73720558371173, 'y': 49.737205583711756}, 'End': {'x': 181.69872981077805, 'y': 131.69872981077805}, 'LineWeight': 5}
+print(triangle.getInfo())
+# -> {'Object': 'Triangle', 'FillColor': 'red', 'OutlineFill': 'blue', 'OutlineWidth': 3, 'RotationCenter': {'x': 200, 'y': 200}, 'Point1': {'x': 159.73720558371173, 'y': 49.737205583711756}, 'Point2': {'x': 181.69872981077805, 'y': 131.69872981077805}, 'Point3': {'x': 129.73720558371173, 'y': 101.69872981077808}}
+
 window.show()
 ```
-<img width="312" height="340" alt="スクリーンショット 2025-09-03 19 44 13" src="https://github.com/user-attachments/assets/e51fba3e-aac8-4f58-9ded-c5452b91984d" />
+<img width="312" height="340" alt="スクリーンショット 2025-09-05 17 58 41" src="https://github.com/user-attachments/assets/3b242579-7e73-40d2-ba54-968c97acbcb9" />
