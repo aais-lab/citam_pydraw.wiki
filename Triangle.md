@@ -2,22 +2,28 @@
 
 
 ## 初期設定（コンストラクタ）
-新しく**Line**クラスのインスタンスを生成し、任意の3点から構成される三角形を描画します。
+新しく**Triangle**クラスのインスタンスを生成し、任意の3点から構成される三角形を描画します。
+
+この時、初期値として枠線の太さは1が設定されています。任意の太さに変更するには`outlineWidth`メソッドを使用してください。
+
+また、後述する`Fill`メソッド、`outlineFill`メソッドを使用するまで、塗りつぶし色及び枠線の塗りつぶし色は`Black(#000000)`が設定されています。
 
 **Syntax**:
 ```python
-line = Line(startX, startY, endX, endY, lineWeight) #  -> Lineインスタンス
+triangle = Triangle(x1, y1, x2, y2, x3, y3) #  -> Triangleインスタンス
 ```
-**戻り値**：新しく作成されたLineインスタンス
+**戻り値**：新しく作成されたTriangleインスタンス
 
 **引数**：
 | name | type | | 概要 | default |
 |:------|:---|:----|:-----|:----|
-| startX | int, float | 必須 | 描画開始点のx座標 |  |
-| startY | int, float | 必須 | 描画開始点のy座標 |  |
-| endX | int, float | 必須 | 描画終了点のx座標 |  |
-| endY | int, float | 必須 | 描画終了点のy座標 |  |
-| lineWeight | int | 任意 | 線の太さ | 1 |
+| x1 | int, float | 必須 | 頂点1のx座標 |  |
+| y1 | int, float | 必須 | 頂点1のy座標 |  |
+| x2 | int, float | 必須 | 頂点2のx座標 |  |
+| y2 | int, float | 必須 | 頂点2のy座標 |  |
+| x3 | int, float | 必須 | 頂点3のx座標 |  |
+| y3 | int, float | 必須 | 頂点3のy座標 |  |
+
 
 **Sample**:
 ```python
@@ -30,8 +36,7 @@ triangle = cd.Triangle(90, 90, 150, 150, 90, 150)
 
 window.show()
 ```
-<img width="312" height="340" alt="スクリーンショット 2025-09-03 16 08 50" src="https://github.com/user-attachments/assets/9dde6e9c-9cf5-4c19-8e5f-663c56799311" />
-
+<img width="312" height="340" alt="スクリーンショット 2025-09-05 17 47 41" src="https://github.com/user-attachments/assets/5d0fe33c-f13c-437d-b423-05b026010625" />
 
 ## 関数（メソッド）
 ***
@@ -42,9 +47,9 @@ window.show()
 
 Syntax:
 ```python
-line.fill(color) # -> 変更されたLineインスタンス
+triangle.fill(color) # -> 変更されたTriangleインスタンス
 ```
-戻り値：変更されたLineインスタンス
+戻り値：変更されたTriangleインスタンス
 
 引数：
 | name | type | | 概要 | default |
@@ -59,18 +64,18 @@ Note:
 
 Sample:
 ```python
-# 直線の色を赤に変更
+# 塗りつぶしの色を赤に変更
 import citam_pydraw as cd
 
 window = cd.Window(200, 200)
-window.title("Lineクラス")
+window.title("Triangleクラス")
 
-line = cd.Line(90, 90, 150, 150, 2)
-line.fill("red")
+triangle = cd.Triangle(90, 90, 150, 150, 90, 150)
+triangle.fill("red")
 
 window.show()
 ```
-<img width="312" height="340" alt="スクリーンショット 2025-09-03 16 09 38" src="https://github.com/user-attachments/assets/4fd4474f-208f-4693-bfec-0591b63e9df5" />
+<img width="312" height="340" alt="スクリーンショット 2025-09-05 17 29 47" src="https://github.com/user-attachments/assets/e70b6aa1-e136-4e4a-8976-3f4b5efe2d01" />
 
 ***
 ### noFill
@@ -78,18 +83,15 @@ window.show()
 
 Syntax:
 ```python
-line.noFill() # -> 変更されたLineインスタンス
+triangle.noFill() # -> 変更されたTriangleインスタンス
 ```
-戻り値：変更されたLineインスタンス
+戻り値：変更されたTriangleインスタンス
 
 引数：なし
 
 Note：
 
-塗りつぶしの色を取り消した場合、デフォルトの`Black(#0000000)`ではなく、**色なし**となり透明化されたのと同じ状態になります。
-色の変更には`fill`メソッドを使用してください。
-
-また、`noFill`メソッドはLineインスタンスの削除は行わないため、図形を削除する目的の場合は`delete`メソッドを利用してください。
+`noFill`メソッドは塗りつぶしの色のみを消去します。そのため、枠線も消去する場合は`noOutline`メソッドを使用してください。
 
 Sample:
 ```python
@@ -97,47 +99,112 @@ Sample:
 import citam_pydraw as cd
 
 window = cd.Window(200, 200)
-window.title("Lineクラス")
+window.title("Triangleクラス")
 
-line = cd.Line(90, 90, 150, 150, 2)
-line.noFill()
+triangle = cd.Triangle(90, 90, 150, 150, 90, 150)
+triangle.noFill()
 
 window.show()
 ```
-<img width="312" height="340" alt="スクリーンショット 2025-09-03 16 10 26" src="https://github.com/user-attachments/assets/643c5063-97b5-45bd-a13d-3186ef80cb01" />
+<img width="312" height="340" alt="スクリーンショット 2025-09-05 17 32 02" src="https://github.com/user-attachments/assets/0612eac1-e89b-4993-bc6c-d61f8ee46bdd" />
 
 ***
-### lineWeight
-すでに宣言されたLineインスタンスの線の太さを変更します。
-
-初期宣言時に指定しない場合及び`lineWeight`メソッドを利用しない場合、初期値は1となります。
+### outlineFill
+すでに宣言されたTriangleインスタンスの枠線の色を変更します。
 
 Syntax:
 ```python
-line.lineWeight(lineWeight) # -> 変更されたLineインスタンス
+triangle.outlineFill(color) # -> 変更されたTriangleインスタンス
 ```
-戻り値：変更されたLineインスタンス
+戻り値：変更されたTriangleインスタンス
 
 引数：
 | name | type | | 概要 | default |
 |:------|:---|:----|:-----|:----|
-| lineWeight | int | 必須 | 直線の太さ | |
+| color | str | 必須 | 塗りつぶしの色 | |
+
+Note:
+
+塗りつぶしの色として使用できるのは色名(white,redなど)、カラーコード(#FFFFFF,#000000など)、[[color]]関数です。
+
+使用可能な色名は[[availableColors]]関数で確認できます。
 
 Sample:
 ```python
-# 線の太さを5に変更
+# 枠線の色を赤に変更
 import citam_pydraw as cd
 
 window = cd.Window(200, 200)
-window.title("Lineクラス")
+window.title("Triangleクラス")
 
-line = cd.Line(90, 90, 150, 150, 2)
-line.lineWeight(5)
+triangle = cd.Triangle(90, 90, 150, 150, 90, 150)
+triangle.outlineFill("red")
 
 window.show()
 ```
-<img width="312" height="340" alt="スクリーンショット 2025-09-03 16 54 01" src="https://github.com/user-attachments/assets/79a07261-4dc8-442d-b3c4-88900c19cad5" />
+<img width="312" height="340" alt="スクリーンショット 2025-09-05 17 38 36" src="https://github.com/user-attachments/assets/70a7bcad-b468-4901-80f7-fdce2358299b" />
 
+***
+### noOutline
+すでに宣言されたTriangleインスタンスの枠線の色を取り消します。
+
+Syntax:
+```python
+triangle.noOutline() # -> 変更されたTriangleインスタンス
+```
+戻り値：変更されたTriangleインスタンス
+
+引数：なし
+
+Note：
+
+`noOutline`メソッドは枠線の塗りつぶしのみを消去します。そのため、図形内部の色も消去する場合は`noFill`メソッドを使用してください。
+
+Sample:
+```python
+# 枠線の色を削除する
+import citam_pydraw as cd
+
+window = cd.Window(200, 200)
+window.title("Triangleクラス")
+
+triangle = cd.Triangle(90, 90, 150, 150, 90, 150)
+triangle.noOutline()
+
+window.show()
+```
+<img width="312" height="340" alt="スクリーンショット 2025-09-05 17 42 58" src="https://github.com/user-attachments/assets/e42fa206-42dd-4b1c-bb23-50f14e57a0e1" />
+
+***
+### outlineWidth
+すでに宣言されたTriangleインスタンスの枠線の太さを変更します。
+
+Syntax:
+```python
+triangle.outlineWidth(width) # -> 変更されたTriangleインスタンス
+```
+戻り値：変更されたTriangleインスタンス
+
+引数：
+| name | type | | 概要 | default |
+|:------|:---|:----|:-----|:----|
+| width | int | 必須 | 枠線の太さ | |
+
+Sample:
+```python
+# 枠線の太さを3に変更（わかりやすいように枠線の色を赤に設定）
+import citam_pydraw as cd
+
+window = cd.Window(200, 200)
+window.title("Triangleクラス")
+
+triangle = cd.Triangle(90, 90, 150, 150, 90, 150)
+triangle.outlineWidth(3)
+triangle.outlineFill("red")
+
+window.show()
+```
+<img width="312" height="340" alt="スクリーンショット 2025-09-05 17 46 21" src="https://github.com/user-attachments/assets/4bfeba47-ad0c-4d9c-8a49-dbb78ed92259" />
 
 ***
 ### changeBasePoint
