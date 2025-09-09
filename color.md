@@ -59,7 +59,7 @@ vivid_blue = cd.color(66, 100, 100)
 print(vivid_blue)
 # -> #000aff
 ```
-### エラーについて
+### 送出され得るエラー
 
 `color()` 関数は、以下の条件で `ColorError` を送出する可能性があります。
 
