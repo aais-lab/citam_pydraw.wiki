@@ -238,6 +238,7 @@ text.delete()
 window.show()
 ```
 <img width="312" height="340" alt="スクリーンショット 2025-09-09 14 08 45" src="https://github.com/user-attachments/assets/fc91a6cb-9c0f-4c0d-88b3-7dbaff008c66" />
+
 ***
 ### getInfo
 
