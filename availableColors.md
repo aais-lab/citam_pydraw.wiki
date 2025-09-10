@@ -15,7 +15,7 @@ availableColors(colorname: str) # -> Window表示、もしくはコンソール�
 ### 引数
 | name | type | | 概要 | default |
 |:------|:---|:----|:-----|:----|
-| _colorname_ | str | 任意 | 確認したい色名 | "all" |
+| _colorname_ | str | 任意 | 確認したい色名 | `"all"` |
 
 ### 戻り値
 なし
