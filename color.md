@@ -2,8 +2,13 @@
 
 変換される色の色空間は、[[colorMode]]メソッドによって自動的に切り替わります。
 
-### 使い方
+## 使い方
 
+```python
+color(v1, v2, v3) # -> 16進数表記のカラーコード(str)
+```
+
+### 機能
 この関数は主に、図形の色や背景色を設定する際に使用します。
 
 例えば`Window`クラスの`background`メソッド、図形クラスの`fill`、`outlineFill`などです。
@@ -30,8 +35,8 @@
 
 `str`: 変換された16進数カラーコード（例：`"#FF0000"`）。
 
-### Sample
-#### RGBで色を定義する（デフォルト設定）
+## Sample
+### RGBで色を定義する（デフォルト設定）
 ```python
 import citam_pydraw as cd
 
@@ -46,7 +51,7 @@ dark_green = cd.color(0, 100, 0)
 print(dark_green)
 # -> #006400
 ```
-#### HSVで色を定義する
+### HSVで色を定義する
 ```python
 import citam_pydraw as cd
 
@@ -59,7 +64,8 @@ vivid_blue = cd.color(66, 100, 100)
 print(vivid_blue)
 # -> #000aff
 ```
-### 送出され得るエラー
+
+## 送出され得るエラー
 
 `color()` 関数は、以下の条件で `ColorError` を送出する可能性があります。
 
