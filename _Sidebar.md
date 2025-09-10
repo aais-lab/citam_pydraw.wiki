@@ -32,7 +32,7 @@
 - [[color]]
 - [[getInfo]]
 - [[clear]]
-- [[stop]]
+- [[stop(animetion)]]
 
 Window
 - [[size]]
