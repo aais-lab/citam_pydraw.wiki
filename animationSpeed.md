@@ -48,7 +48,7 @@ setup()
 draw()
 window.show()
 ```
-![30](https://github.com/user-attachments/assets/1b700e81-fc20-43d5-a252-fcba1a58bc3e)
+<img width="312" height="340" alt="30" src="https://github.com/user-attachments/assets/ff5f0891-a5bb-4e18-970a-d7f2c2426175" />
 
 ### アニメーションを速くする
 
@@ -61,7 +61,7 @@ from citam_pydraw import animation
 def setup():
     global window, cnt
     cnt = 0
-    window = cd.Window()
+    window = cd.Window(200, 200)
     window.title("animation")
     
     # アニメーション速度を最も速く設定 (rate=100)
@@ -72,13 +72,14 @@ def draw():
     global cnt
     cd.Line(0, 0, cnt, cnt)
     cnt += 1
-    if cnt > 500 :
+    if cnt > 200 :
         cnt = 0
 
 setup()
 draw()
 window.show()
 ```
+<img width="312" height="340" alt="100" src="https://github.com/user-attachments/assets/3ccce8ec-11fb-4ad3-bf9e-5c10f3384966" />
 
 ### アニメーションを遅くする
 
@@ -91,7 +92,7 @@ from citam_pydraw import animation
 def setup():
     global window, cnt
     cnt = 0
-    window = cd.Window()
+    window = cd.Window(200, 200)
     window.title("animation")
     
     # アニメーション速度を最も遅く設定 (rate=1)
@@ -102,7 +103,7 @@ def draw():
     global cnt
     cd.Line(0, 0, cnt, cnt)
     cnt += 1
-    if cnt > 500 :
+    if cnt > 200 :
         cnt = 0
 
 setup()
@@ -110,6 +111,7 @@ draw()
 window.show()
 
 ```
+<img width="312" height="340" alt="1" src="https://github.com/user-attachments/assets/bbe04b15-17da-447f-bfc2-aef9d51de798" />
 
 ## 送出され得るエラー
 
