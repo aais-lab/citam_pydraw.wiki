@@ -21,7 +21,7 @@ availableColors(colorname: str) # -> Window表示、もしくはコンソール�
 ### 戻り値
     なし
 
-## 使用例
+## Sample
 
 ### 利用可能な色名と色見本を一覧で表示
 
