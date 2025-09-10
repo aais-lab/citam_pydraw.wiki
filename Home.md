@@ -113,7 +113,7 @@ GUIアプリケーションにおけるウィンドウ作成、図形描画、�
   - [[EnvironmentException]]
   - [[ProcessingIsLaggy]]
 - **よくある現象と対処法**
-  - [[準備中…]]
+  - 準備中…
 ## Developers Guide
 **citam_pydraw**の保守管理を行う人向けの、環境構築やコーディング規約などの開発ガイドを示しています。
 - 概要
