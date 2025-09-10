@@ -32,7 +32,7 @@ import citam_pydraw as cd
 # 利用可能なすべてのフォントを表示
 cd.availableFonts()
 ```
-<img width="1538" height="1056" alt="スクリーンショット 2025-09-10 17 40 14" src="https://github.com/user-attachments/assets/0595e826-4586-474e-af49-822413b31ce2" />
+<img width="1000" height="900" alt="スクリーンショット 2025-09-10 17 40 14" src="https://github.com/user-attachments/assets/0595e826-4586-474e-af49-822413b31ce2" />
 
 ### 指定したフォントが利用可能かコンソールに表示
 
