@@ -30,7 +30,7 @@ import citam_pydraw as cd
 # 利用可能なすべての色を表示
 cd.availableColors()
 ```
-<img width="1182" height="769" alt="スクリーンショット 2025-09-10 16 09 18" src="https://github.com/user-attachments/assets/c88c2a41-f78d-4781-9f40-87133eb793c3" />
+<img width="1000" height="800" alt="スクリーンショット 2025-09-10 16 09 18" src="https://github.com/user-attachments/assets/c88c2a41-f78d-4781-9f40-87133eb793c3" />
 
 ### 指定した色が利用可能かコンソールに表示
 
