@@ -52,7 +52,7 @@ line = cd.Line(0, 0, 200, 200)
 # show() を呼び出す前に clear() を使うこともできます
 cd.clear()
 
-# ウィンドウを再表示（キャンバスは空の状態です）
+# ウィンドウを表示（キャンバスは空の状態です）
 window.show()
 ```
 <img width="312" height="340" alt="スクリーンショット 2025-09-10 18 53 12" src="https://github.com/user-attachments/assets/9c2d2d74-3aa9-4db1-ba0c-400a19ad2f15" />
