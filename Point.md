@@ -62,7 +62,7 @@ point.rotate(angle: int) # -> 'Point'
 
 ### `getInfo() -> dict`
 ```python
-point.getInfo() # -> 'Point'
+point.getInfo() # -> dict
 ```
 
   - **機能**: 点の現在の設定情報を辞書形式で取得します。
