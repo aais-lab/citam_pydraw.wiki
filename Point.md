@@ -99,7 +99,7 @@ print(point.getInfo())
 # -> {'Object': 'Point', 'FillColor': 'black', 'OutlineFill': '', 'OutlineWidth': 1, 'RotationCenter': {'x': 0, 'y': 0}, 'CenterPoint': {'x': 100, 'y': 100}, 'Size': 5}
 
 point.fill("red")
-point.changeBasePoint(200, 200)
+point.setRotationCenter(200, 200)
 point.rotate(30)
 print(point.getInfo())
 # -> {'Object': 'Point', 'FillColor': 'red', 'OutlineFill': '', 'OutlineWidth': 1, 'RotationCenter': {'x': 200, 'y': 200}, 'CenterPoint': {'x': 163.39745962155612, 'y': 63.39745962155612}, 'Size': 5}
