@@ -13,8 +13,8 @@
   - Homebrew + pyenv環境では、Pythonのバージョンに対応したPython-tkが必要です
 - 必要ライブラリ
 　- Pillow : 11.2以降
+　- just_playback : 0.1.8以降
 - その他環境
-  - afplayが動作すること
   - tkinterでウィンドウを出すことが可能な環境であること
 
 MacBook等のローカル環境に環境構築をしたくない場合、Docker環境を用意しています。
