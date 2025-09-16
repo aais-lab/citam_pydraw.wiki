@@ -43,20 +43,20 @@ Users Guideは、citam_pydrawを活用するための情報を提供します。
 ```python
 
 # v2.0以降
-import citam_pydraw as cp
+import citam_pydraw as cd
 
 # v2.0以前
-# import IP as cp
+# import IP as cd
 
 # ウィンドウの生成
-window = cp.Window(width=400, height=400)
+window = cd.Window(width=400, height=400)
 window.background(color(255,255,255)).title("図形の描画")
 
 # 点の描画
-cp.Point(x=100, y=100, size=5)
+cd.Point(x=100, y=100, size=5)
 
 # 直線の描画
-line = cp.Line(startX=150, startY=150, endX=180, endY=180)
+line = cd.Line(startX=150, startY=150, endX=180, endY=180)
 line.lineWeight(lineWeight=5)
 
 # ウィンドウの表示
