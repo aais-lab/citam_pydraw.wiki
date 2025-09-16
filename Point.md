@@ -1,5 +1,5 @@
-`Point` クラスは、単一の点を描画するためのクラスです。点はごく小さな円として描画され、その位置とサイズ、色を管理できます。
 
+`Point` クラスは、単一の点を描画するためのクラスです。点はごく小さな円として描画され、その位置とサイズ、色を管理できます。
 
 ## 初期設定（インスタンスの作成）
 
@@ -18,44 +18,61 @@ Point(x: int|float, y: int|float, size: int|float)
 **戻り値**: `Point` オブジェクト。
 
 ## 利用可能なメソッド
-
 `Point` クラスは、基底クラスである `Figure` クラスのメソッドを継承しています。
-***
+
 ### `fill(color: str) -> 'Point'`
+```python
+point.fill(color: str) # -> 'Point'
+```
 
   - **機能**: 点の塗りつぶし色を変更します。
   - **引数**:
       - `color` (`str`): 設定したい色。
   - **戻り値**: `Point` オブジェクト自身。
-***
+
 ### `noFill() -> 'Point'`
+```python
+point.noFill() # -> 'Point'
+```
 
   - **機能**: 点の塗りつぶしを解除します。
   - **引数**: なし。
   - **戻り値**: `Point` オブジェクト自身。
-***
+
 ### `setRotationCenter(base_x: int|float, base_y: int|float) -> 'Point'`
+```python
+point.setRotationCenter(base_x: int|float, base_y: int|float) # -> 'Point'
+```
 
   - **機能**: 回転の基準点を設定します。
   - **引数**:
       - `base_x` (`int` または `float`): 新しい回転基準点のX座標。
       - `base_y` (`int` または `float`): 新しい回転基準点のY座標。
   - **戻り値**: `Point` オブジェクト自身。
-***
+
 ### `rotate(angle: int) -> 'Point'`
+```python
+point.rotate(angle: int) # -> 'Point'
+```
 
   - **機能**: 設定された回転の中心点に対して、点を回転させます。
   - **引数**:
       - `angle` (`int`): 回転させる角度（度数法）。
   - **戻り値**: `Point` オブジェクト自身。
-***
+
 ### `getInfo() -> dict`
+```python
+point.getInfo() # -> 'Point'
+```
 
   - **機能**: 点の現在の設定情報を辞書形式で取得します。
   - **引数**: なし。
   - **戻り値**: 点の情報を格納した`dict`。
-***
+
 ### `delete() -> None`
+```python
+point.delete() # -> None
+```
 
   - **機能**: キャンバスから点を削除します。
   - **引数**: なし。
@@ -70,6 +87,7 @@ Point(x: int|float, y: int|float, size: int|float)
 | `NotFoundFunction` | 点は輪郭線を持たないため、`outlineFill()`、`noOutline()`、`outlineWidth()` メソッドは使用できません。これらのメソッドを呼び出すと、このエラーが送出されます。 | これらのメソッドは `Point` クラスでは利用できません。代わりに `fill()` や `noFill()` を使用して、点の色を変更してください。 |
 
 ## Sample
+
 ```python
 import citam_pydraw as cd
 
