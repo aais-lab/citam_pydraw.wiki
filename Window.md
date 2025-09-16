@@ -26,6 +26,9 @@ Window(width: int = 500, height: int = 500, background: str = "white")
 ## 利用可能なメソッド
 ***
 ### `size(width: int, height: int) -> 'Window'`
+```python
+window.size(width: int, height: int) # -> 'Window'
+```
 
   - **機能**: 既存のウィンドウのサイズを変更します。
   - **引数**:
@@ -34,6 +37,9 @@ Window(width: int = 500, height: int = 500, background: str = "white")
   - **戻り値**: `Window`オブジェクト自身。
 ***
 ### `title(title: str) -> 'Window'`
+```python
+window.title(title: str) # -> 'Window'
+```
 
   - **機能**: ウィンドウのタイトルバーに表示される文字列を設定します。
   - **引数**:
@@ -41,6 +47,9 @@ Window(width: int = 500, height: int = 500, background: str = "white")
   - **戻り値**: `Window`オブジェクト自身。
 ***
 ### `background(background: str) -> 'Window'`
+```python
+window.background(background: str) # -> 'Window'
+```
 
   - **機能**: ウィンドウの背景色を変更します。
   - **引数**:
@@ -48,12 +57,18 @@ Window(width: int = 500, height: int = 500, background: str = "white")
   - **戻り値**: `Window`オブジェクト自身。
 ***
 ### `getInfo() -> dict`
+```python
+window.getInfo() # -> dict
+```
 
   - **機能**: ウィンドウの現在の設定情報（タイトル、サイズ、背景色など）を辞書形式で取得します。
   - **引数**: なし。
   - **戻り値**: ウィンドウの情報を格納した`dict`。
 ***
 ### `show() -> None`
+```python
+window.show() # -> None
+```
 
   - **機能**: ウィンドウを画面に表示し、アプリケーションのメインループを開始します。**このメソッドが呼び出されるまで、ウィンドウは表示されません。**
   - **引数**: なし。
