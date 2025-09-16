@@ -2,7 +2,7 @@
 
 `Figure` クラスを継承しており、基本的な図形操作（塗りつぶし、回転など）に加えて、線に特化した機能を提供します。
 
-## インスタンスの作成
+## 初期設定（インスタンスの作成）
 
 ```python
 Line(startX: int|float, startY: int|float, endX: int|float, endY: int|float, lineWeight: int = 1) # -> 'Line'
@@ -26,28 +26,6 @@ Line(startX: int|float, startY: int|float, endX: int|float, endY: int|float, lin
 `Line` クラスは、`Figure` クラスのメソッドを継承し、さらに独自のメソッドも持ちます。
 
 ***
-### `lineWeight(lineWeight: int) -> 'Line'`
-
-```python
-line.lineWeight(lineWeight: int) # -> 'Line'
-```
-
-  - **機能**: 線の太さを変更します。
-  - **引数**:
-      - `lineWeight` (`int`): 設定したい太さ（ピクセル単位）。
-  - **戻り値**: `Line`オブジェクト自身。
-***
-### `rotate(angle: int) -> 'Line'`
-
-```python
-line.rotate(angle: int) # -> 'Line'
-```
-
-  - **機能**: 設定された回転の中心点に対して、線を回転させます。
-  - **引数**:
-      - `angle` (`int`): 回転させる角度（度数法）。
-  - **戻り値**: `Line`オブジェクト自身。
-***
 ### `fill(color: str) -> 'Line'`
 ```python
 line.fill(color: str) # -> 'Line'
@@ -67,6 +45,17 @@ line.noFill() # -> 'Line'
   - **引数**: なし。
   - **戻り値**: `Line`オブジェクト自身。
 ***
+### `lineWeight(lineWeight: int) -> 'Line'`
+
+```python
+line.lineWeight(lineWeight: int) # -> 'Line'
+```
+
+  - **機能**: 線の太さを変更します。
+  - **引数**:
+      - `lineWeight` (`int`): 設定したい太さ（ピクセル単位）。
+  - **戻り値**: `Line`オブジェクト自身。
+***
 ### `setRotationCenter(base_x: int|float, base_y: int|float) -> 'Line'`
 ```python
 line.setRotationCenter(base_x: int|float, base_y: int|float) # -> 'Line'
@@ -76,6 +65,17 @@ line.setRotationCenter(base_x: int|float, base_y: int|float) # -> 'Line'
   - **引数**:
       - `base_x` (`int` または `float`): 新しい回転基準点のX座標。
       - `base_y` (`int` または `float`): 新しい回転基準点のY座標。
+  - **戻り値**: `Line`オブジェクト自身。
+***
+### `rotate(angle: int) -> 'Line'`
+
+```python
+line.rotate(angle: int) # -> 'Line'
+```
+
+  - **機能**: 設定された回転の中心点に対して、線を回転させます。
+  - **引数**:
+      - `angle` (`int`): 回転させる角度（度数法）。
   - **戻り値**: `Line`オブジェクト自身。
 ***
 ### `getInfo() -> dict`
