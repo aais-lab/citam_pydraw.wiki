@@ -1,15 +1,15 @@
-**Window**は、GUI アプリケーションの基盤となるメインウィンドウを管理するクラスです。
-ウィンドウのサイズ、タイトル、背景色などを設定し、アプリケーションの表示を制御します。
+`Window` クラスは、グラフィックを描画するためのアプリケーションウィンドウを作成・管理するためのクラスです。アプリケーションの土台となる画面を定義し、そのサイズ、タイトル、背景色などを設定します。このクラスは、一度しかインスタンス化できない**シングルトン**として設計されています。
 
 
-## 初期設定（コンストラクタ）
-新しいウィンドウを作成し、初期設定を行います。
+## 初期設定（インスタンスの作成）
 
-**Syntax**:
+`Window`クラスのインスタンスは、アプリケーションの起動時に一度だけ作成します。
+
 ```python
-window = Window(width, height, background) #  -> Windowインスタンス
+Window(width: int = 500, height: int = 500, background: str = "white")
 ```
-**戻り値**：新しく作成されたWindowインスタンス
+
+**機能**：新しいウィンドウを作成します。
 
 **引数**：
 | name | type | | 概要 | default |
@@ -18,190 +18,87 @@ window = Window(width, height, background) #  -> Windowインスタンス
 | _height_| int | 任意 | ウィンドウの高さ (ピクセル単位) | 500 |
 | _backgraound_ | str | 任意 | ウィンドウの背景色 | 'white' |
 
-**Note**：
+- `width`,`height` : ウィンドウの高さをピクセル単位で指定します。デフォルトは`500`です。
+- `background`: ウィンドウの背景色を色名またはカラーコードで指定します。デフォルトは`"white"`です。
 
-大きさを指定しない場合、500x500サイズのウィンドウになります。
+**戻り値**：`Window`オブジェクト。
 
-また、指定されたウィンドウサイズが上限値 ([[MAX_WIDTH]], [[MAX_HEIGHT]]) を超える場合、ValueError が発生します。
-
-[[MAX_WIDTH]], [[MAX_HEIGHT]]の初期値は次のとおりです。
-| val | default |
-|:--- |:--------|
-| [[MAX_WIDTH]] | 1000 |
-| [[MAX_HEIGHT]] | 700 |
-
-上限値を変更するには[[windowMaxSize]]関数を使用してください。
-
-**Sample**：
-```python
-# 200x200の白紙ウィンドウを表示するサンプル
-import citam_pydraw as cd
-
-window = cd.Window(200, 200)
-
-# デフォルトの値で宣言する場合（500x500）
-# window = cd.Window()
-
-window.show()
-
-```
-<img width="312" height="340" alt="スクリーンショット 2025-08-26 19 28 32" src="https://github.com/user-attachments/assets/84f36f55-4223-474e-9659-0d09000aea8b" />
-
-## 関数（メソッド）
+## 利用可能なメソッド
 ***
-### size
-すでに宣言されたWindowインスタンスの`width`および`height`を変更します。
+### `size(width: int, height: int) -> 'Window'`
 
-Syntax:
+  - **機能**: 既存のウィンドウのサイズを変更します。
+  - **引数**:
+      - `width` (`int`): 新しいウィンドウの幅。
+      - `height` (`int`): 新しいウィンドウの高さ。
+  - **戻り値**: `Window`オブジェクト自身。
+***
+### `title(title: str) -> 'Window'`
+
+  - **機能**: ウィンドウのタイトルバーに表示される文字列を設定します。
+  - **引数**:
+      - `title` (`str`): 設定したいタイトル。
+  - **戻り値**: `Window`オブジェクト自身。
+***
+### `background(background: str) -> 'Window'`
+
+  - **機能**: ウィンドウの背景色を変更します。
+  - **引数**:
+      - `background` (`str`): 新しい背景色を色名またはカラーコードで指定します。
+  - **戻り値**: `Window`オブジェクト自身。
+***
+### `getInfo() -> dict`
+
+  - **機能**: ウィンドウの現在の設定情報（タイトル、サイズ、背景色など）を辞書形式で取得します。
+  - **引数**: なし。
+  - **戻り値**: ウィンドウの情報を格納した`dict`。
+***
+### `show() -> None`
+
+  - **機能**: ウィンドウを画面に表示し、アプリケーションのメインループを開始します。**このメソッドが呼び出されるまで、ウィンドウは表示されません。**
+  - **引数**: なし。
+  - **戻り値**: なし。
+
+## プロパティ (読み取り専用)
+
+  - `height` (`int`): 現在のウィンドウの高さを取得します。
+  - `width` (`int`): 現在のウィンドウの幅を取得します。
+
+## エラーについて
+
+`Window`クラスのインスタンス作成時やメソッド呼び出し時に、以下のエラーが発生する可能性があります。
+
+| エラー | 原因 | 対処法 |
+| :----- | :----- | :----- |
+| `ValueError` | 指定した幅または高さが、設定されている最大サイズ（`MAX_WIDTH` と `MAX_HEIGHT`）を超えた場合に発生します。 | ・ウィンドウのサイズを、最大サイズ以下に設定してください。<br>・より大きなサイズのウィンドウを作成したい場合は、`windowMaxSize()`関数を使用して最大サイズを変更してください。 |
+| `BackgroundException` | `background()` メソッドの引数に画像が指定された場合に発生します。 | 背景色には色名またはカラーコードを指定してください。|
+
+## Sample
+
 ```python
-window.size(width, height) # -> 変更されたWindowインスタンス
-```
-戻り値：変更されたWindowインスタンス
-
-引数：
-| name | type | | 概要 | default |
-|:------|:---|:----|:-----|:----|
-| width | int | 必須 | ウィンドウの幅 (ピクセル単位) | |
-| height | int | 必須 | ウィンドウの高さ (ピクセル単位) | |
-
-Note:
-
-コンストラクタと同様指定されたウィンドウサイズが上限値 ([[MAX_WIDTH]], [[MAX_HEIGHT]]) を超える場合、ValueError が発生します。
-
-[[MAX_WIDTH]], [[MAX_HEIGHT]]の初期値は次のとおりです。
-| val | default |
-|:--- |:--------|
-| [[MAX_WIDTH]] | 1000 |
-| [[MAX_HEIGHT]] | 700 |
-
-上限値を変更するには[[windowMaxSize]]関数を使用してください。
-
-Sample:
-```python
-# ウィンドウサイズを500x200に変更
 import citam_pydraw as cd
 
-window = cd.Window(200, 200)
+# ウィンドウの作成と設定
+# 幅600、高さ400、背景色をブルーに設定
+window = cd.Window()
+window.size(600, 400)
+window.background("blue")
+window.title("私の最初のウィンドウ")
+
+# ウィンドウのサイズを変更
 window.size(500, 200)
 
-window.show()
-
-```
-<img width="612" height="340" alt="スクリーンショット 2025-08-26 19 30 57" src="https://github.com/user-attachments/assets/71f6d592-265e-465b-82dd-6198beb565f5" />
-
-***
-### title
-すでに宣言されたWindowインスタンスに、Windowのタイトルを設定します。
-
-`title`メソッドを使用しない場合、Windowのタイトルは「tk」です。
-
-Syntax:
-```python
-window.title(title) # -> 変更されたWindowインスタンス
-```
-戻り値：変更されたWindowインスタンス
-
-引数：
-| name | type | | 概要 | default |
-|:------|:---|:----|:-----|:----|
-| title | str | 必須 | Windowのタイトル | |
-
-Sample:
-```python
-# ウィンドウ名をSampleに変更
-import citam_pydraw as cd
-
-window = cd.Window(200, 200)
-window.title("sample")
-
-window.show()
-```
-<img width="312" height="340" alt="スクリーンショット 2025-08-26 19 37 48" src="https://github.com/user-attachments/assets/ea0260b4-a600-4df1-a54f-e84387b7a523" />
-
-***
-### background
-すでに宣言されたWindowインスタンスの背景色を変更します。
-
-`background`メソッドを使用しない場合、Windowの背景色は`White(#FFFFFF)`です。
-
-Syntax:
-```python
-window.background(background) # -> 変更されたWindowインスタンス
-```
-戻り値：変更されたWindowインスタンス
-
-引数：
-| name | type | | 概要 | default |
-|:------|:---|:----|:-----|:----|
-| background | str | 必須 | 背景色 | |
-
-Note:
-
-背景色として使用できるのは色名(white,redなど)、カラーコード(#FFFFFF,#000000など)、[[color]]関数です。
-
-使用可能な色名は[[availableColors]]関数で確認できます。
-
-Sample:
-```python
-# ウィンドウの背景色を青に変更
-import citam_pydraw as cd
-
-window = cd.Window(200, 200)
-window.background("blue")
-
-window.show()
-
-```
-<img width="312" height="340" alt="スクリーンショット 2025-08-26 19 39 03" src="https://github.com/user-attachments/assets/9695ce20-c24b-45db-a627-a5e0f3ca061a" />
-
-***
-### getInfo
-
-呼び出されたWindowインスタンスに設定されている情報を出力します。
-
-Syntax:
-```python
-window.getInfo() # -> Windowインスタンスに設定されている情報(dict)
-```
-戻り値：Windowインスタンスに設定されている情報(dict)
-
-引数：なし
-
-Note:
-それぞれのクラスにおいて固有の情報が返却されます。
-
-Windowクラスでは`Object(クラス名)``Title(ウィンドウタイトル)``Size(ウィンドウの大きさ)``BackgroundColor(背景色)`です。
-
-Sample:
-```python
-# これまでのサンプルの変更全てを適応
-import citam_pydraw as cd
-
-window = cd.Window(200, 200)
-window.size(500, 200)
-window.title("sample")
-window.background("blue")
-
+# 現在の設定を出力
 print(window.getInfo())
 # -> {'Object': 'Window', 'Title': 'sample', 'Size': {'Width': 500, 'Height': 200}, 'BackgroundColor': 'blue'}
 
+# 現在のウィンドウの高さと幅を出力
+print(f"height: {window.height}")
+# -> height: 200
+print(f"width: {window.width}")
+# -> width: 500
+
+# ウィンドウを表示
 window.show()
 ```
-<img width="612" height="340" alt="スクリーンショット 2025-09-02 0 32 30" src="https://github.com/user-attachments/assets/9b14a341-99b9-4223-81c6-6c47c668014d" />
-
-***
-### show
-
-このメソッドが呼び出されるまでに実行された、画像や文字の描画、イベント処理等による変更を反映したウィンドウを画面に表示します。
-
-Syntax:
-```python
-window.show() # -> None
-```
-戻り値：None
-
-引数：なし
-
-Note:
-
-`show`メソッドを実行するまで、ディスプレイにはGUIアプリケーションは表示されません。
+<img width="612" height="340" alt="スクリーンショット 2025-09-17 1 19 14" src="https://github.com/user-attachments/assets/e865734f-e034-468a-92ee-1db2547ed02b" />
