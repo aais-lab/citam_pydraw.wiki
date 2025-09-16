@@ -5,7 +5,7 @@
 ## インスタンスの作成
 
 ```python
-Line(startX: int|float, startY: int|float, endX: int|float, endY: int|float, lineWeight: int = 1) -> 'Line'
+Line(startX: int|float, startY: int|float, endX: int|float, endY: int|float, lineWeight: int = 1) # -> 'Line'
 ```
 
 **機能**: 指定された2つの点（始点と終点）を結ぶ直線を作成します。
