@@ -1,20 +1,16 @@
-**Triangle**は、任意の座標点3つからなる三角形を描画するクラスです。
+`Triangle` クラスは、3つの頂点を持つ三角形を描画・操作するためのクラスです。
 
+`Figure` クラスを継承しており、基本的な図形操作（塗りつぶし、輪郭線の設定、回転など）が可能です。
 
-## 初期設定（コンストラクタ）
-新しく**Triangle**クラスのインスタンスを生成し、任意の3点から構成される三角形を描画します。
+## 初期設定（インスタンスの作成）
 
-この時、初期値として枠線の太さは1が設定されています。任意の太さに変更するには`outlineWidth`メソッドを使用してください。
-
-また、後述する`Fill`メソッド、`outlineFill`メソッドを使用するまで、塗りつぶし色及び枠線の塗りつぶし色は`Black(#000000)`が設定されています。
-
-**Syntax**:
 ```python
-triangle = Triangle(x1, y1, x2, y2, x3, y3) #  -> Triangleインスタンス
+Triangle(x1: int|float, y1: int|float, x2: int|float, y2: int|float, x3: int|float, y3: int|float) # -> Triangle
 ```
-**戻り値**：新しく作成されたTriangleインスタンス
 
-**引数**：
+**機能**: 3つの頂点の座標を指定して三角形を描画します。
+
+**引数**:
 | name | type | | 概要 | default |
 |:------|:---|:----|:-----|:----|
 | x1 | int, float | 必須 | 頂点1のx座標 |  |
@@ -23,331 +19,104 @@ triangle = Triangle(x1, y1, x2, y2, x3, y3) #  -> Triangleインスタンス
 | y2 | int, float | 必須 | 頂点2のy座標 |  |
 | x3 | int, float | 必須 | 頂点3のx座標 |  |
 | y3 | int, float | 必須 | 頂点3のy座標 |  |
+- `x1`, `y1` (`int` または `float`): 1つ目の頂点の座標。
+- `x2`, `y2` (`int` または `float`): 2つ目の頂点の座標。
+- `x3`, `y3` (`int` または `float`): 3つ目の頂点の座標。
 
+**戻り値**: 新しい`Triangle`オブジェクト。
 
-**Sample**:
+## 利用可能なメソッド
+
+`Triangle` クラスは、`Figure` クラスのメソッドを継承し、さらに独自のメソッドも持ちます。
+
+### `fill(color: str) -> 'Triangle'`
 ```python
-import citam_pydraw as cd
-
-window = cd.Window(200, 200)
-window.title("Triangleクラス")
-
-triangle = cd.Triangle(90, 90, 150, 150, 90, 150)
-
-window.show()
-```
-<img width="312" height="340" alt="スクリーンショット 2025-09-05 17 47 41" src="https://github.com/user-attachments/assets/5d0fe33c-f13c-437d-b423-05b026010625" />
-
-## 関数（メソッド）
-***
-### fill
-すでに宣言されたLineインスタンスの塗りつぶし色を変更します。
-
-`fill`メソッドを使用しない場合、塗りつぶし色は`Black(#000000)`です。
-
-Syntax:
-```python
-triangle.fill(color) # -> 変更されたTriangleインスタンス
-```
-戻り値：変更されたTriangleインスタンス
-
-引数：
-| name | type | | 概要 | default |
-|:------|:---|:----|:-----|:----|
-| color | str | 必須 | 塗りつぶしの色 | |
-
-Note:
-
-塗りつぶしの色として使用できるのは色名(white,redなど)、カラーコード(#FFFFFF,#000000など)、[[color]]関数です。
-
-使用可能な色名は[[availableColors]]関数で確認できます。
-
-Sample:
-```python
-# 塗りつぶしの色を赤に変更
-import citam_pydraw as cd
-
-window = cd.Window(200, 200)
-window.title("Triangleクラス")
-
-triangle = cd.Triangle(90, 90, 150, 150, 90, 150)
-triangle.fill("red")
-
-window.show()
-```
-<img width="312" height="340" alt="スクリーンショット 2025-09-05 17 29 47" src="https://github.com/user-attachments/assets/e70b6aa1-e136-4e4a-8976-3f4b5efe2d01" />
-
-***
-### noFill
-すでに宣言されたLineインスタンスの塗りつぶしの色を取り消します。
-
-Syntax:
-```python
-triangle.noFill() # -> 変更されたTriangleインスタンス
-```
-戻り値：変更されたTriangleインスタンス
-
-引数：なし
-
-Note：
-
-`noFill`メソッドは塗りつぶしの色のみを消去します。そのため、枠線も消去する場合は`noOutline`メソッドを使用してください。
-
-Sample:
-```python
-# 塗りつぶしの色を削除する
-import citam_pydraw as cd
-
-window = cd.Window(200, 200)
-window.title("Triangleクラス")
-
-triangle = cd.Triangle(90, 90, 150, 150, 90, 150)
-triangle.noFill()
-
-window.show()
-```
-<img width="312" height="340" alt="スクリーンショット 2025-09-05 17 32 02" src="https://github.com/user-attachments/assets/0612eac1-e89b-4993-bc6c-d61f8ee46bdd" />
-
-***
-### outlineFill
-すでに宣言されたTriangleインスタンスの枠線の色を変更します。
-
-Syntax:
-```python
-triangle.outlineFill(color) # -> 変更されたTriangleインスタンス
-```
-戻り値：変更されたTriangleインスタンス
-
-引数：
-| name | type | | 概要 | default |
-|:------|:---|:----|:-----|:----|
-| color | str | 必須 | 塗りつぶしの色 | |
-
-Note:
-
-塗りつぶしの色として使用できるのは色名(white,redなど)、カラーコード(#FFFFFF,#000000など)、[[color]]関数です。
-
-使用可能な色名は[[availableColors]]関数で確認できます。
-
-Sample:
-```python
-# 枠線の色を赤に変更
-import citam_pydraw as cd
-
-window = cd.Window(200, 200)
-window.title("Triangleクラス")
-
-triangle = cd.Triangle(90, 90, 150, 150, 90, 150)
-triangle.outlineFill("red")
-
-window.show()
-```
-<img width="312" height="340" alt="スクリーンショット 2025-09-05 17 38 36" src="https://github.com/user-attachments/assets/70a7bcad-b468-4901-80f7-fdce2358299b" />
-
-***
-### noOutline
-すでに宣言されたTriangleインスタンスの枠線の色を取り消します。
-
-Syntax:
-```python
-triangle.noOutline() # -> 変更されたTriangleインスタンス
-```
-戻り値：変更されたTriangleインスタンス
-
-引数：なし
-
-Note：
-
-`noOutline`メソッドは枠線の塗りつぶしのみを消去します。そのため、図形内部の色も消去する場合は`noFill`メソッドを使用してください。
-
-Sample:
-```python
-# 枠線の色を削除する
-import citam_pydraw as cd
-
-window = cd.Window(200, 200)
-window.title("Triangleクラス")
-
-triangle = cd.Triangle(90, 90, 150, 150, 90, 150)
-triangle.noOutline()
-
-window.show()
-```
-<img width="312" height="340" alt="スクリーンショット 2025-09-05 17 42 58" src="https://github.com/user-attachments/assets/e42fa206-42dd-4b1c-bb23-50f14e57a0e1" />
-
-***
-### outlineWidth
-すでに宣言されたTriangleインスタンスの枠線の太さを変更します。
-
-Syntax:
-```python
-triangle.outlineWidth(width) # -> 変更されたTriangleインスタンス
-```
-戻り値：変更されたTriangleインスタンス
-
-引数：
-| name | type | | 概要 | default |
-|:------|:---|:----|:-----|:----|
-| width | int | 必須 | 枠線の太さ | |
-
-Sample:
-```python
-# 枠線の太さを3に変更（わかりやすいように枠線の色を赤に設定）
-import citam_pydraw as cd
-
-window = cd.Window(200, 200)
-window.title("Triangleクラス")
-
-triangle = cd.Triangle(90, 90, 150, 150, 90, 150)
-triangle.outlineWidth(3)
-triangle.outlineFill("red")
-
-window.show()
-```
-<img width="312" height="340" alt="スクリーンショット 2025-09-05 17 46 21" src="https://github.com/user-attachments/assets/4bfeba47-ad0c-4d9c-8a49-dbb78ed92259" />
-
-***
-### changeBasePoint
-すでに宣言されたTriangleインスタンスの回転の中心点となる座標を変更します。
-
-`changeBasePoint`メソッドを利用しない場合、回転の中心点は画面上の左上隅`x:0, y:0`となります。
-
-Syntax:
-```python
-triangle.changeBasePoint(base_x, base_y) # -> 変更されたTriangleインスタンス
-```
-戻り値：変更されたTriangleインスタンス
-
-引数：
-| name | type | | 概要 | default |
-|:------|:---|:----|:-----|:----|
-| base_x | int, float | 必須 | 回転の中心に設定する座標点のx座標 | |
-| base_y | int, float | 必須 | 回転の中心に設定する座標点のy座標 | |
-
-Sample:
-```python
-import citam_pydraw as cd
-
-window = cd.Window(200, 200)
-window.title("Triangleクラス")
-
-triangle = cd.Triangle(90, 90, 150, 150, 90, 150)
-
-print("RotationCenter:", triangle.getInfo()["RotationCenter"])
-# -> RotationCenter: {'x': 0, 'y': 0}
-
-triangle.changeBasePoint(200, 200)
-print("RotationCenter:", triangle.getInfo()["RotationCenter"])
-# -> RotationCenter: {'x': 200, 'y': 200}
-
-window.show()
+triangle.fill(color: str) # -> 'Triangle'
 ```
 
-***
-### rotate
+  - **機能**: 三角形の塗りつぶし色を変更します。
+  - **引数**:
+      - `color` (`str`): 設定したい色。
+  - **戻り値**: `Triangle`オブジェクト自身。
 
-すでに宣言されたTriangleインスタンスを、初期値である画面上の左上隅`x:0, y:0`もしくは`changeBasePoint`メソッドで設定された座標点を中心として、`rotate`メソッドで指定した角度を内角とみなして回転させます。
-
-Syntax:
+### `noFill() -> 'Triangle'`
 ```python
-triangle.rotate(angle) # -> 変更されたTriangleインスタンス
+triangle.noFill() # -> 'Triangle'
 ```
-戻り値：変更されたTriangleインスタンス
 
-引数：
-| name | type | | 概要 | default |
-|:------|:---|:----|:-----|:----|
-| angle | int | 必須 | 回転の内角 | |
+  - **機能**: 三角形の塗りつぶしを解除します。
+  - **引数**: なし。
+  - **戻り値**: `Triangle`オブジェクト自身。
 
-Note:
-
-`angle`は正の値で指定された場合に時計回り、負の値の場合は反時計回りとなります。
-
-また、内角の指定は整数かつ度数法で行なってください。実数及び弧度法での指定には対応していません。
-
-Sample:
+### `outlineFill(color: str) -> 'Triangle'`
 ```python
-# 基準点を変更せずに30°回転
-import citam_pydraw as cd
-
-window = cd.Window(200, 200)
-window.title("Triangleクラス")
-
-triangle = cd.Triangle(90, 90, 150, 150, 90, 150)
-print("RotationCenter:", triangle.getInfo()["RotationCenter"])
-# -> RotationCenter: {'x': 0, 'y': 0}
-
-triangle.rotate(30)
-
-window.show()
+triangle.outlineFill(color: str) # -> 'Triangle'
 ```
-<img width="312" height="340" alt="スクリーンショット 2025-09-05 17 51 37" src="https://github.com/user-attachments/assets/e7fc3349-b6cb-41e5-b960-aa3f3f18037f" />
 
+  - **機能**: 三角形の輪郭線の色を変更します。
+  - **引数**:
+      - `color` (`str`): 設定したい色。
+  - **戻り値**: `Triangle`オブジェクト自身。
+
+### `noOutline() -> 'Triangle'`
 ```python
-# 基準点を右下端に変更して30°回転
-import citam_pydraw as cd
-
-window = cd.Window(200, 200)
-window.title("Triangleクラス")
-
-triangle = cd.Triangle(90, 90, 150, 150, 90, 150)
-triangle.changeBasePoint(200, 200)
-print("RotationCenter:", triangle.getInfo()["RotationCenter"])
-# -> RotationCenter: {'x': 200, 'y': 200}
-triangle.rotate(30)
-
-window.show()
+triangle.noOutline() # -> 'Triangle'
 ```
-<img width="312" height="340" alt="スクリーンショット 2025-09-05 17 52 25" src="https://github.com/user-attachments/assets/c28e82de-b434-4b35-94b6-1c9e566bdd99" />
 
-***
-### delete
+  - **機能**: 三角形の輪郭線を非表示にします。
+  - **引数**: なし。
+  - **戻り値**: `Triangle`オブジェクト自身。
 
-すでに宣言されたTriangleインスタンスを削除します。
+### `outlineWidth(width: int) -> 'Triangle'`
+```python
+triangle.outlineWidth(width: int) # -> 'Triangle'
+```
 
-Syntax:
+  - **機能**: 三角形の輪郭線の太さを変更します。
+  - **引数**:
+      - `width` (`int`): 設定したい太さ（ピクセル単位）。
+  - **戻り値**: `Triangle`オブジェクト自身。
+
+### `setRotationCenter(base_x: int|float, base_y: int|float) -> 'Triangle'`
+```python
+triangle.setRotationCenter(base_x: int|float, base_y: int|float) # -> 'Triangle'
+```
+
+  - **機能**: 回転の基準点を設定します。
+  - **引数**:
+      - `base_x` (`int` または `float`): 新しい回転基準点のX座標。
+      - `base_y` (`int` または `float`): 新しい回転基準点のY座標。
+  - **戻り値**: `Triangle`オブジェクト自身。
+
+### `rotate(angle: int) -> 'Triangle'`
+```python
+triangle.rotate(angle: int) # -> 'Triangle'
+```
+
+  - **機能**: 設定された回転の中心点に対して、三角形を回転させます。
+  - **引数**:
+      - `angle` (`int`): 回転させる角度（度数法）。
+  - **戻り値**: `Triangle`オブジェクト自身。
+
+### `getInfo() -> dict`
+```python
+triangle.getInfo() # -> dict
+```
+
+  - **機能**: 三角形の現在の設定情報（各頂点の座標、色など）を辞書形式で取得します。
+  - **引数**: なし。
+  - **戻り値**: 三角形の情報を格納した`dict`。
+
+### `delete() -> None`
 ```python
 triangle.delete() # -> None
 ```
-戻り値：なし
 
-引数：なし
+  - **機能**: キャンバスから三角形を削除します。
+  - **引数**: なし。
+  - **戻り値**: なし。
 
-Note:
-
-非表示ではなくインスタンスを削除するため、再描画が必要な場合は再度Triangleインスタンスを作成する必要があります。
-
-また、`delete`メソッドを使用した後は、削除したインスタンスに対して他のメソッドを使用することはできません。
-
-Sample:
-```python
-# インスタンスを削除するため、描画されない
-import citam_pydraw as cd
-
-window = cd.Window(200, 200)
-window.title("Triangleクラス")
-
-triangle = cd.Triangle(90, 90, 150, 150, 90, 150)
-triangle.delete()
-
-window.show()
-```
-<img width="312" height="340" alt="スクリーンショット 2025-09-05 17 54 59" src="https://github.com/user-attachments/assets/47f8e5cf-9632-4a04-94c0-a214de97bd8c" />
-
-***
-### getInfo
-
-呼び出されたTriangleインスタンスに設定されている情報を出力します。
-
-Syntax:
-```python
-triangle.getInfo() # -> Triangleインスタンスに設定されている情報(dict)
-```
-戻り値：Triangleインスタンスに設定されている情報(dict)
-
-引数：なし
-
-Sample:
+## Sample
 ```python
 import citam_pydraw as cd
 
@@ -359,7 +128,7 @@ triangle.fill("red")
 triangle.outlineFill("blue")
 triangle.outlineWidth(3)
 
-triangle.changeBasePoint(200, 200)
+triangle.setRotationCenter(200, 200)
 triangle.rotate(30)
 
 print(triangle.getInfo())
