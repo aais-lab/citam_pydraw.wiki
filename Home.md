@@ -73,7 +73,7 @@ GUIアプリケーションにおけるウィンドウ作成、図形描画、�
       - [[show(Image)]]
     - Music
       - [[play]]
-      - [[stop]]
+      - [[stop(Music)]]
   - Variables
     - [[変数アクセスガイド]]
     - [[Mouse]]
