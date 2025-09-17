@@ -51,6 +51,7 @@ GUIアプリケーションにおけるウィンドウ作成、図形描画、�
       - [[size]]
       - [[title]]
       - [[background]]
+      - [[show(Window)]]
     - Figure
       - [[fill]]
       - [[noFill]]
