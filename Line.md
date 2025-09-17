@@ -8,93 +8,94 @@
 Line(startX: int|float, startY: int|float, endX: int|float, endY: int|float, lineWeight: int = 1) # -> 'Line'
 ```
 
-**機能**: 指定された2つの点（始点と終点）を結ぶ直線を作成します。
+**機能**: 指定された2つの点（始点と終点）を結ぶ直線を作成します
 
 **引数**:
+
 | name | type | | 概要 | default |
-|:-|:---|:----|:|:----|
+|:-|:---|:----|:---|:----|
 | startX | int, float | 必須 | 描画開始点のx座標 |  |
 | startY | int, float | 必須 | 描画開始点のy座標 |  |
 | endX | int, float | 必須 | 描画終了点のx座標 |  |
 | endY | int, float | 必須 | 描画終了点のy座標 |  |
 | lineWeight | int | 任意 | 線の太さ | 1 |
 
-**戻り値**: 新しい`Line`オブジェクト。
+**戻り値**: 新しい`Line`オブジェクト
 
 ## 利用可能なメソッド
 
 `Line` クラスは、`Figure` クラスのメソッドを継承し、さらに独自のメソッドも持ちます。
 
 ***
-### `fill(color: str) -> 'Line'`
+### `fill(color: str)`
 ```python
 line.fill(color: str) # -> 'Line'
 ```
 
-  - **機能**: 線の色を変更します。
+  - **機能**: 線の色を変更します
   - **引数**:
-      - `color` (`str`): 設定したい色。
-  - **戻り値**: `Line`オブジェクト自身。
+      - `color` (`str`): 設定したい色
+  - **戻り値**: `Line`オブジェクト自身
 ***
-### `noFill() -> 'Line'`
+### `noFill()`
 ```python
 line.noFill() # -> 'Line'
 ```
 
-  - **機能**: 線の色を透明にします。
-  - **引数**: なし。
-  - **戻り値**: `Line`オブジェクト自身。
+  - **機能**: 線の色を透明にします
+  - **引数**: なし
+  - **戻り値**: `Line`オブジェクト自身
 ***
-### `lineWeight(lineWeight: int) -> 'Line'`
+### `lineWeight(lineWeight: int)`
 
 ```python
 line.lineWeight(lineWeight: int) # -> 'Line'
 ```
 
-  - **機能**: 線の太さを変更します。
+  - **機能**: 線の太さを変更します
   - **引数**:
-      - `lineWeight` (`int`): 設定したい太さ（ピクセル単位）。
-  - **戻り値**: `Line`オブジェクト自身。
+      - `lineWeight` (`int`): 設定したい太さ（ピクセル単位）
+  - **戻り値**: `Line`オブジェクト自身
 ***
-### `setRotationCenter(base_x: int|float, base_y: int|float) -> 'Line'`
+### `setRotationCenter(base_x: int|float, base_y: int|float)`
 ```python
 line.setRotationCenter(base_x: int|float, base_y: int|float) # -> 'Line'
 ```
 
-  - **機能**: 回転の基準点を設定します。
+  - **機能**: 回転の基準点を設定します
   - **引数**:
-      - `base_x` (`int` または `float`): 新しい回転基準点のX座標。
-      - `base_y` (`int` または `float`): 新しい回転基準点のY座標。
-  - **戻り値**: `Line`オブジェクト自身。
+      - `base_x` (`int` または `float`): 新しい回転基準点のX座標
+      - `base_y` (`int` または `float`): 新しい回転基準点のY座標
+  - **戻り値**: `Line`オブジェクト自身
 ***
-### `rotate(angle: int) -> 'Line'`
+### `rotate(angle: int)`
 
 ```python
 line.rotate(angle: int) # -> 'Line'
 ```
 
-  - **機能**: 設定された回転の中心点に対して、線を回転させます。
+  - **機能**: 設定された回転の中心点に対して、線を回転させます
   - **引数**:
-      - `angle` (`int`): 回転させる角度（度数法）。
-  - **戻り値**: `Line`オブジェクト自身。
+      - `angle` (`int`): 回転させる角度（度数法）
+  - **戻り値**: `Line`オブジェクト自身
 ***
-### `getInfo() -> dict`
+### `getInfo()`
 ```python
 line.getInfo() # -> dict
 ```
 
-  - **機能**: 線の現在の設定情報（始点、終点、太さなど）を辞書形式で取得します。
-  - **引数**: なし。
-  - **戻り値**: 線の情報を格納した`dict`。
+  - **機能**: 線の現在の設定情報（始点、終点、太さなど）を辞書形式で取得します
+  - **引数**: なし
+  - **戻り値**: 線の情報を格納した`dict`
 ***
-### `delete() -> None`
+### `delete()`
 ```python
 line.delete() # -> None
 ```
 
-  - **機能**: キャンバスから線を削除します。
-  - **引数**: なし。
-  - **戻り値**: なし。
+  - **機能**: キャンバスから線を削除します
+  - **引数**: なし
+  - **戻り値**: なし
 
 ## エラーについて
 
