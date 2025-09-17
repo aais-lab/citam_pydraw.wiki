@@ -68,7 +68,7 @@ GUIアプリケーションにおけるウィンドウ作成、図形描画、�
       - [[changeBasePoint]]
       - [[rotate]]
     - Image
-      - [[changeAncker]]
+      - [[changeAnchor]]
       - [[rotate]]
       - [[show(Image)]]
     - Music
