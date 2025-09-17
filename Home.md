@@ -65,7 +65,7 @@ GUIアプリケーションにおけるウィンドウ作成、図形描画、�
     - Text
       - [[font]]
       - [[fill]]
-      - [[changeBasePoint]]
+      - [[setRotationCenter]]
       - [[rotate]]
     - Image
       - [[changeAnchor]]
