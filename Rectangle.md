@@ -25,7 +25,7 @@ Rectangle(x: int|float, y: int|float, width: int|float, height: int|float)
 `Rectangle` クラスは、`Figure` クラスのメソッドを継承し、さらに独自のメソッドも持ちます。
 
 ***
-### `fill(color: str) -> 'Rectangle'`
+### `fill(color: str)`
 ```python
 rectangle.fill(color: str) # -> 'Rectangle'
 ```
@@ -35,7 +35,7 @@ rectangle.fill(color: str) # -> 'Rectangle'
       - `color` (`str`): 設定したい色
   - **戻り値**: `Rectangle`オブジェクト自身
 ***
-### `noFill() -> 'Rectangle'`
+### `noFill()`
 ```python
 rectangle.noFill() # -> 'Rectangle'
 ```
@@ -44,7 +44,7 @@ rectangle.noFill() # -> 'Rectangle'
   - **引数**: なし
   - **戻り値**: `Rectangle`オブジェクト自身
 ***
-### `outlineFill(color: str) -> 'Rectangle'`
+### `outlineFill(color: str)`
 ```python
 rectangle.outlineFill(color: str) # -> 'Rectangle'
 ```
@@ -54,7 +54,7 @@ rectangle.outlineFill(color: str) # -> 'Rectangle'
       - `color` (`str`): 設定したい色
   - **戻り値**: `Rectangle`オブジェクト自身
 ***
-### `noOutline() -> 'Rectangle'`
+### `noOutline()`
 ```python
 rectangle.noOutline() # -> 'Rectangle'
 ```
@@ -63,7 +63,7 @@ rectangle.noOutline() # -> 'Rectangle'
   - **引数**: なし
   - **戻り値**: `Rectangle`オブジェクト自身
 ***
-### `outlineWidth(width: int) -> 'Rectangle'`
+### `outlineWidth(width: int)`
 ```python
 rectangle.outlineWidth(width: int) # -> 'Rectangle'
 ```
@@ -73,7 +73,7 @@ rectangle.outlineWidth(width: int) # -> 'Rectangle'
       - `width` (`int`): 設定したい太さ（ピクセル単位）
   - **戻り値**: `Rectangle`オブジェクト自身
 ***
-### `setRotationCenter(base_x: int|float, base_y: int|float) -> 'Rectangle'`
+### `setRotationCenter(base_x: int|float, base_y: int|float)`
 ```python
 rectangle.setRotationCenter(base_x: int|float, base_y: int|float) # -> 'Rectangle'
 ```
@@ -84,7 +84,7 @@ rectangle.setRotationCenter(base_x: int|float, base_y: int|float) # -> 'Rectangl
       - `base_y` (`int` または `float`): 新しい回転基準点のY座標
   - **戻り値**: `Rectangle`オブジェクト自身
 ***
-### `rotate(angle: int) -> 'Rectangle'`
+### `rotate(angle: int)`
 ```python
 rectangle.rotate(angle: int) # -> 'Rectangle'
 ```
@@ -94,7 +94,7 @@ rectangle.rotate(angle: int) # -> 'Rectangle'
       - `angle` (`int`): 回転させる角度（度数法）
   - **戻り値**: `Rectangle`オブジェクト自身
 ***
-### `getInfo() -> dict`
+### `getInfo()`
 ```python
 rectangle.getInfo() # -> dict
 ```
@@ -103,7 +103,7 @@ rectangle.getInfo() # -> dict
   - **引数**: なし
   - **戻り値**: 長方形の情報を格納した`dict`
 ***
-### `delete() -> None`
+### `delete()`
 ```python
 rectangle.delete() # -> None
 ```
