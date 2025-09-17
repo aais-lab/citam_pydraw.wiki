@@ -19,7 +19,7 @@ Point(x: int|float, y: int|float, size: int|float)
 
 ## 利用可能なメソッド
 `Point` クラスは、基底クラスである `Figure` クラスのメソッドを継承しています。
-
+***
 ### `fill(color: str)`
 ```python
 point.fill(color: str) # -> 'Point'
@@ -29,7 +29,7 @@ point.fill(color: str) # -> 'Point'
   - **引数**:
       - `color` (`str`): 設定したい色
   - **戻り値**: `Point` オブジェクト自身
-
+***
 ### `noFill()`
 ```python
 point.noFill() # -> 'Point'
@@ -38,7 +38,7 @@ point.noFill() # -> 'Point'
   - **機能**: 点の塗りつぶしを解除します
   - **引数**: なし
   - **戻り値**: `Point` オブジェクト自身
-
+***
 ### `setRotationCenter(base_x: int|float, base_y: int|float)`
 ```python
 point.setRotationCenter(base_x: int|float, base_y: int|float) # -> 'Point'
@@ -49,7 +49,7 @@ point.setRotationCenter(base_x: int|float, base_y: int|float) # -> 'Point'
       - `base_x` (`int` または `float`): 新しい回転基準点のX座標
       - `base_y` (`int` または `float`): 新しい回転基準点のY座標
   - **戻り値**: `Point` オブジェクト自身
-
+***
 ### `rotate(angle: int) `
 ```python
 point.rotate(angle: int) # -> 'Point'
@@ -59,7 +59,7 @@ point.rotate(angle: int) # -> 'Point'
   - **引数**:
       - `angle` (`int`): 回転させる角度（度数法）
   - **戻り値**: `Point` オブジェクト自身
-
+***
 ### `getInfo()`
 ```python
 point.getInfo() # -> dict
@@ -68,7 +68,7 @@ point.getInfo() # -> dict
   - **機能**: 点の現在の設定情報を辞書形式で取得します
   - **引数**: なし
   - **戻り値**: 点の情報を格納した`dict`
-
+***
 ### `delete()`
 ```python
 point.delete() # -> None
