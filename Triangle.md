@@ -28,93 +28,93 @@ Triangle(x1: int|float, y1: int|float, x2: int|float, y2: int|float, x3: int|flo
 ## 利用可能なメソッド
 
 `Triangle` クラスは、`Figure` クラスのメソッドを継承し、さらに独自のメソッドも持ちます。
-
+***
 ### `fill(color: str) -> 'Triangle'`
 ```python
 triangle.fill(color: str) # -> 'Triangle'
 ```
 
-  - **機能**: 三角形の塗りつぶし色を変更します。
+  - **機能**: 三角形の塗りつぶし色を変更します
   - **引数**:
-      - `color` (`str`): 設定したい色。
-  - **戻り値**: `Triangle`オブジェクト自身。
-
+      - `color` (`str`): 設定したい色
+  - **戻り値**: `Triangle`オブジェクト自身
+***
 ### `noFill() -> 'Triangle'`
 ```python
 triangle.noFill() # -> 'Triangle'
 ```
 
-  - **機能**: 三角形の塗りつぶしを解除します。
-  - **引数**: なし。
-  - **戻り値**: `Triangle`オブジェクト自身。
-
+  - **機能**: 三角形の塗りつぶしを解除します
+  - **引数**: なし
+  - **戻り値**: `Triangle`オブジェクト自身
+***
 ### `outlineFill(color: str) -> 'Triangle'`
 ```python
 triangle.outlineFill(color: str) # -> 'Triangle'
 ```
 
-  - **機能**: 三角形の輪郭線の色を変更します。
+  - **機能**: 三角形の輪郭線の色を変更します
   - **引数**:
-      - `color` (`str`): 設定したい色。
-  - **戻り値**: `Triangle`オブジェクト自身。
-
+      - `color` (`str`): 設定したい色
+  - **戻り値**: `Triangle`オブジェクト自身
+***
 ### `noOutline() -> 'Triangle'`
 ```python
 triangle.noOutline() # -> 'Triangle'
 ```
 
-  - **機能**: 三角形の輪郭線を非表示にします。
-  - **引数**: なし。
-  - **戻り値**: `Triangle`オブジェクト自身。
-
+  - **機能**: 三角形の輪郭線を非表示にします
+  - **引数**: なし
+  - **戻り値**: `Triangle`オブジェクト自身
+***
 ### `outlineWidth(width: int) -> 'Triangle'`
 ```python
 triangle.outlineWidth(width: int) # -> 'Triangle'
 ```
 
-  - **機能**: 三角形の輪郭線の太さを変更します。
+  - **機能**: 三角形の輪郭線の太さを変更します
   - **引数**:
-      - `width` (`int`): 設定したい太さ（ピクセル単位）。
-  - **戻り値**: `Triangle`オブジェクト自身。
-
+      - `width` (`int`): 設定したい太さ（ピクセル単位）
+  - **戻り値**: `Triangle`オブジェクト自身
+***
 ### `setRotationCenter(base_x: int|float, base_y: int|float) -> 'Triangle'`
 ```python
 triangle.setRotationCenter(base_x: int|float, base_y: int|float) # -> 'Triangle'
 ```
 
-  - **機能**: 回転の基準点を設定します。
+  - **機能**: 回転の基準点を設定します
   - **引数**:
-      - `base_x` (`int` または `float`): 新しい回転基準点のX座標。
-      - `base_y` (`int` または `float`): 新しい回転基準点のY座標。
-  - **戻り値**: `Triangle`オブジェクト自身。
-
+      - `base_x` (`int` または `float`): 新しい回転基準点のX座標
+      - `base_y` (`int` または `float`): 新しい回転基準点のY座標
+  - **戻り値**: `Triangle`オブジェクト自身
+***
 ### `rotate(angle: int) -> 'Triangle'`
 ```python
 triangle.rotate(angle: int) # -> 'Triangle'
 ```
 
-  - **機能**: 設定された回転の中心点に対して、三角形を回転させます。
+  - **機能**: 設定された回転の中心点に対して、三角形を回転させます
   - **引数**:
-      - `angle` (`int`): 回転させる角度（度数法）。
-  - **戻り値**: `Triangle`オブジェクト自身。
-
+      - `angle` (`int`): 回転させる角度（度数法）
+  - **戻り値**: `Triangle`オブジェクト自身
+***
 ### `getInfo() -> dict`
 ```python
 triangle.getInfo() # -> dict
 ```
 
-  - **機能**: 三角形の現在の設定情報（各頂点の座標、色など）を辞書形式で取得します。
-  - **引数**: なし。
-  - **戻り値**: 三角形の情報を格納した`dict`。
-
+  - **機能**: 三角形の現在の設定情報（各頂点の座標、色など）を辞書形式で取得します
+  - **引数**: なし
+  - **戻り値**: 三角形の情報を格納した`dict`
+***
 ### `delete() -> None`
 ```python
 triangle.delete() # -> None
 ```
 
-  - **機能**: キャンバスから三角形を削除します。
-  - **引数**: なし。
-  - **戻り値**: なし。
+  - **機能**: キャンバスから三角形を削除します
+  - **引数**: なし
+  - **戻り値**: なし
 
 ## Sample
 ```python
