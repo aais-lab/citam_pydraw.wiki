@@ -1,118 +1,77 @@
-**Music**は、任意の音楽ファイルを再生するクラスです。
 
-> このクラスは、環境依存性が高いため今後大きく変更する予定です。
+`Music` クラスは、音楽ファイルを読み込んで再生・停止などの操作を行うためのクラスです。
 
-## 初期設定（コンストラクタ）
-指定された音楽ファイルを読み込み、新しいMusicインスタンスを作成します。
+## 初期設定（インスタンスの作成）
 
-音楽ファイルは、実行するPythonファイルと同じ階層に`data`というフォルダを作成して格納してください。
+`Music` クラスのインスタンスは、`loadMusic()` 関数を介して作成します。直接 `Music()` コンストラクタを呼び出すことはありません。
 
-**Syntax**:
 ```python
-Music = loadMusic(filename) #  -> Musicインスタンス
+loadMusic(filename: str) # -> 'Music'
 ```
-**戻り値**：新しく作成されたMusicインスタンス
 
-**引数**：
+**機能**: 指定されたファイル名の音楽ファイルを読み込み、`Music` オブジェクトを返します
+
+**引数**:
 | name | type | | 概要 | default |
 |:------|:---|:----|:-----|:----|
-| filename | str | 必須 | dataフォルダからのパス |  |
+| filename | str | 必須 | `data`フォルダからのパス |  |
 
-**Note**：
+- `filename` (`str`): `data` フォルダ内にある音楽ファイルのファイル名（例: `"my_song.mp3"`）
+  - `data`フォルダ内にフォルダを作成し階層構造にした場合はdataフォルダからのパスを指定してください 
 
-`filename`に指定されたファイルに対して、自動的にdataフォルダまでのパスを補う構造になっています。そのため、実行するPythonファイルと同じ階層に作成したdataフォルダの中に読み込む音楽ファイルを入れる必要があります。
+**戻り値**: 新しい `Music` オブジェクト
 
-
-dataフォルダ内にフォルダを作成し階層構造にした場合はdataフォルダからのパスを`filename`に指定してください。
-
-dataフォルダがない場合、`filename`に指定されたファイルがない場合は`LoadingException`が送出されます。
-
-**Sample**：
-```python
-# ウィンドウ中央に画像を表示する
-import citam_pydraw as cd
-
-window = cd.Window(200, 200)
-window.title("Musicクラス")
-
-music = cd.loadMusic("sample.mp3")
-
-window.show()
-```
-<img width="312" height="340" alt="スクリーンショット 2025-09-09 18 28 37" src="https://github.com/user-attachments/assets/49c697ba-122a-436d-afd8-b01e3359d393" />
-
-## 関数（メソッド）
+## 利用可能なメソッド
 ***
-### play
-すでに宣言されたMusicインスタンスの音楽ファイルを再生します。
-
-Syntax:
+### `play()`
 ```python
 music.play() # -> None
 ```
-戻り値：なし
 
-引数：なし
-
-Sample:
-```python
-# ウィンドウ中央に画像を表示する
-import citam_pydraw as cd
-
-window = cd.Window(200, 200)
-window.title("Musicクラス")
-
-music = cd.loadMusic("sample.mp3")
-music.play()
-
-window.show()
-```
-<img width="312" height="340" alt="スクリーンショット 2025-09-09 18 28 37" src="https://github.com/user-attachments/assets/49c697ba-122a-436d-afd8-b01e3359d393" />
-
+- **機能**: 読み込んだ音楽ファイルの再生を開始します
+- **引数**: なし
+- **戻り値**: なし
 ***
-### stop
-すでに宣言されたMusicインスタンスの音楽ファイルが再生されている時に実行すると、再生を停止します。
-
-再生しているプロセスを破棄するため、一時停止ではありません。再度`play`メソッドを実行すると始めから再生されます。
-
-Syntax:
+### `stop()`
 ```python
 music.stop() # -> None
 ```
-戻り値：なし
 
-引数：なし
-
-Sample:
-```python
-# ウィンドウ中央に画像を表示する
-import citam_pydraw as cd
-
-window = cd.Window(200, 200)
-window.title("Musicクラス")
-
-music = cd.loadMusic("sample.mp3")
-music.play()
-
-music.stop()
-window.show()
-```
-<img width="312" height="340" alt="スクリーンショット 2025-09-09 18 28 37" src="https://github.com/user-attachments/assets/49c697ba-122a-436d-afd8-b01e3359d393" />
-
+- **機能**: 現在再生中の音楽を停止します
+- **引数**: なし
+- **戻り値**: なし
 ***
-### getInfo
-
-呼び出されたMusicインスタンスに設定されている情報を出力します。
-
-Syntax:
+### `getInfo()`
 ```python
-music.getInfo() # -> Musicインスタンスに設定されている情報(dict)
+music.getInfo() # -> dict
 ```
-戻り値：Musicインスタンスに設定されている情報(dict)
 
-引数：なし
+- **機能**: 音楽ファイルの現在の設定情報（ファイルパスなど）を辞書形式で取得します
+- **引数**: なし
+- **戻り値**: 音楽の情報を格納した `dict`
 
-Sample:
+## プロパティ (読み取り専用)
+***
+### `isPlaying` (`bool`)
+
+- **機能**: 音楽が現在再生中であるか否かを示します
+  - 再生中であれば `True`、停止中であれば `False` を返します
+
+## エラーについて
+`Music`クラスのメソッド呼び出し時に、以下のエラーが発生する可能性があります。
+
+**`LoadingException`**:
+| エラー | 原因 | 対処法 |
+| :-- | :-- | :-- |
+| `指定されたファイルがないか、ファイルではありません。` | `loadMusic()` 関数で、指定されたファイルが見つからない場合に発生します。 | `loadMusic()` に渡すファイル名が正しいか、スペルミスがないか確認してください。 |
+| `ファイルの読み込みが指示されましたが、dataフォルダがありません。` | `loadMusic()` 関数で、`data`フォルダが存在しない場合に発生します。 | 実行ファイルと同じ階層に`data`という名前のフォルダがあり、その中に画像ファイルが保存されているか確認してください。 |
+
+**`FileTypeError`**:
+| エラー | 原因 | 対処法 |
+| :-- | :-- | :-- |
+| `指定されたファイルは対応しているファイル形式ではありません。` | `loadMusic()` 関数に、サポートされていないファイル形式（MP3, WAV以外）が指定された場合に発生します。 | MP3またはWAV形式の音楽ファイルを使用してください。 |
+
+## Sample
 ```python
 import citam_pydraw as cd
 
@@ -121,8 +80,10 @@ window.title("Musicクラス")
 
 music = cd.loadMusic("sample.mp3")
 
+music.play()
 print(music.getInfo())
 # -> {'FilePath': 'file/to/path/data/sample.mp3'}
+music.stop()
 
 window.show()
 ```
