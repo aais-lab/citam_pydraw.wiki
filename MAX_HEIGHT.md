@@ -1,17 +1,13 @@
 
 `MAX_HEIGHT`変数は、`citam_pydraw`で作成できるウィンドウの最大の高さを定義するグローバル変数です。
 
-## 使い方
-
-### 機能
+**機能**:
 
 - この変数は、`Window`クラスのインスタンスを作成する際や、`Window.size()`メソッドで高さを変更する際に適用される最大高さ（ピクセル単位）を決定します。
 - デフォルト値は`700`です。
 - この値を超える高さを指定すると、`ValueError`が送出されます。
 
-### 型
-
-`int`
+**型**:`int`
 
 ## Sample
 
@@ -21,7 +17,7 @@
 import citam_pydraw as cd
 
 # MAX_HEIGHTの値を確認
-print(cd.MAX_HEIGHT)
+print(cd.Window.MAX_HEIGHT())
 # -> 1000
 ```
 
