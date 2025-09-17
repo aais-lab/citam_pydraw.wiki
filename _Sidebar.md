@@ -59,7 +59,7 @@ Text
 - [[rotate]]
 
 Image
-- [[changeAncker]]
+- [[changeAnchor]]
 - [[rotate]]
 - [[show(Image)]]
 
