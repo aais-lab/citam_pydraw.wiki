@@ -61,7 +61,7 @@ Text
 Image
 - [[changeAncker]]
 - [[rotate]]
-- [[show]]
+- [[show(Image)]]
 
 Music
 - [[play]]
