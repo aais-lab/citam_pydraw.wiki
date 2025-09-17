@@ -1,361 +1,118 @@
-**Ellipse**は、任意の座標を中心として、指定した幅と高さの楕円を描画するクラスです。
 
-幅と高さを同じ値にすることで円も描画できます。
+`Ellipse` クラスは、楕円を描画・操作するためのクラスです。`Figure` クラスを継承しており、基本的な図形操作（塗りつぶし、輪郭線の設定、回転など）が可能です。
 
-## 初期設定（コンストラクタ）
-新しく**Ellipse**クラスのインスタンスを生成し、任意の座標を中心として、指定した幅と高さの楕円を描画します。
+円は、幅と高さが等しい楕円として描画できます。
 
-この時、初期値として枠線の太さは1が設定されています。任意の太さに変更するには`outlineWidth`メソッドを使用してください。
+## 初期設定（インスタンスの作成）
 
-また、後述する`Fill`メソッド、`outlineFill`メソッドを使用するまで、塗りつぶし色及び枠線の塗りつぶし色は`Black(#000000)`が設定されています。
-
-**Syntax**:
 ```python
-ellipse = Ellipse(x, y, width, height) #  -> Ellipseインスタンス
+Ellipse(x: int|float, y: int|float, width: int|float, height: int|float) #  -> 'Ellipse'
 ```
-**戻り値**：新しく作成されたEllipseインスタンス
 
-**引数**：
+**機能**: 指定された中心点、幅、高さを基に楕円を描画します
+
+**引数**:
 | name | type | | 概要 | default |
 |:------|:---|:----|:-----|:----|
-| x | int, float | 必須 | 頂点1のx座標 |  |
-| y | int, float | 必須 | 頂点1のy座標 |  |
+| x | int, float | 必須 | 楕円の中心点のx座標 |  |
+| y | int, float | 必須 | 楕円の中心点のy座標 |  |
 | width | int, float | 必須 | 楕円の幅 |  |
 | height | int, float | 必須 | 楕円の高さ |  |
 
+**戻り値**: 新しい`Ellipse`オブジェクト
 
-**Sample**:
-```python
-import citam_pydraw as cd
+## 利用可能なメソッド
 
-window = cd.Window(200, 200)
-window.title("Ellipseクラス")
-
-ellipse = cd.Ellipse(90, 90, 100, 120)
-
-window.show()
-```
-<img width="312" height="340" alt="スクリーンショット 2025-09-06 0 16 52" src="https://github.com/user-attachments/assets/aee3cc63-6bf8-4090-be57-2615d0383b12" />
-
-
-## 関数（メソッド）
+`Ellipse` クラスは、`Figure` クラスのメソッドを継承し、さらに独自のメソッドも持ちます。
 ***
-### fill
-すでに宣言されたLineインスタンスの塗りつぶし色を変更します。
-
-`fill`メソッドを使用しない場合、塗りつぶし色は`Black(#000000)`です。
-
-Syntax:
+### `fill(color: str)`
 ```python
-ellipse.fill(color) # -> 変更されたEllipseインスタンス
+ellipse.fill(color: str) # -> 'Ellipse'
 ```
-戻り値：変更されたEllipseインスタンス
 
-引数：
-| name | type | | 概要 | default |
-|:------|:---|:----|:-----|:----|
-| color | str | 必須 | 塗りつぶしの色 | |
-
-Note:
-
-塗りつぶしの色として使用できるのは色名(white,redなど)、カラーコード(#FFFFFF,#000000など)、[[color]]関数です。
-
-使用可能な色名は[[availableColors]]関数で確認できます。
-
-Sample:
-```python
-# 塗りつぶしの色を赤に変更
-import citam_pydraw as cd
-
-window = cd.Window(200, 200)
-window.title("Ellipseクラス")
-
-ellipse = cd.Ellipse(90, 90, 100, 120)
-ellipse.fill("red")
-
-window.show()
-```
-<img width="312" height="340" alt="スクリーンショット 2025-09-06 0 17 20" src="https://github.com/user-attachments/assets/7d86f7e2-e7b0-4b23-a456-d89d8aee235f" />
-
-
+  - **機能**: 楕円の塗りつぶし色を変更します
+  - **引数**:
+      - `color` (`str`): 設定したい色
+  - **戻り値**: `Ellipse`オブジェクト自身
 ***
-### noFill
-すでに宣言されたLineインスタンスの塗りつぶしの色を取り消します。
-
-Syntax:
+### `noFill()`
 ```python
-ellipse.noFill() # -> 変更されたEllipseインスタンス
+ellipse.noFill() # -> 'Ellipse'
 ```
-戻り値：変更されたEllipseインスタンス
 
-引数：なし
-
-Note：
-
-`noFill`メソッドは塗りつぶしの色のみを消去します。そのため、枠線も消去する場合は`noOutline`メソッドを使用してください。
-
-Sample:
-```python
-# 塗りつぶしの色を削除する
-import citam_pydraw as cd
-
-window = cd.Window(200, 200)
-window.title("Ellipseクラス")
-
-ellipse = cd.Ellipse(90, 90, 100, 120)
-ellipse.noFill()
-
-window.show()
-```
-<img width="312" height="340" alt="スクリーンショット 2025-09-06 0 17 37" src="https://github.com/user-attachments/assets/dddc7a49-eda1-4eba-891a-9e85ec9b5270" />
-
+  - **機能**: 楕円の塗りつぶしを解除します
+  - **引数**: なし
+  - **戻り値**: `Ellipse`オブジェクト自身
 ***
-### outlineFill
-すでに宣言されたEllipseインスタンスの枠線の色を変更します。
-
-Syntax:
+### `outlineFill(color: str)`
 ```python
-ellipse.outlineFill(color) # -> 変更されたEllipseインスタンス
+ellipse.outlineFill(color: str) # -> 'Ellipse'
 ```
-戻り値：変更されたEllipseインスタンス
 
-引数：
-| name | type | | 概要 | default |
-|:------|:---|:----|:-----|:----|
-| color | str | 必須 | 塗りつぶしの色 | |
-
-Note:
-
-塗りつぶしの色として使用できるのは色名(white,redなど)、カラーコード(#FFFFFF,#000000など)、[[color]]関数です。
-
-使用可能な色名は[[availableColors]]関数で確認できます。
-
-Sample:
-```python
-# 枠線の色を赤に変更
-import citam_pydraw as cd
-
-window = cd.Window(200, 200)
-window.title("Ellipseクラス")
-
-ellipse = cd.Ellipse(90, 90, 100, 120)
-ellipse.outlineFill("red")
-
-window.show()
-```
-<img width="312" height="340" alt="スクリーンショット 2025-09-06 0 18 06" src="https://github.com/user-attachments/assets/1f6d1789-4d9e-4d11-b45d-75cc4ad1c960" />
-
-
+  - **機能**: 楕円の輪郭線の色を変更します
+  - **引数**:
+      - `color` (`str`): 設定したい色
+  - **戻り値**: `Ellipse`オブジェクト自身
 ***
-### noOutline
-すでに宣言されたEllipseインスタンスの枠線の色を取り消します。
-
-Syntax:
+### `noOutline()`
 ```python
-ellipse.noOutline() # -> 変更されたEllipseインスタンス
+ellipse.noOutline() # -> 'Ellipse'
 ```
-戻り値：変更されたEllipseインスタンス
 
-引数：なし
-
-Note：
-
-`noOutline`メソッドは枠線の塗りつぶしのみを消去します。そのため、図形内部の色も消去する場合は`noFill`メソッドを使用してください。
-
-Sample:
-```python
-# 枠線の色を削除する
-import citam_pydraw as cd
-
-window = cd.Window(200, 200)
-window.title("Ellipseクラス")
-
-ellipse = cd.Ellipse(90, 90, 100, 120)
-ellipse.noOutline()
-
-window.show()
-```
-<img width="312" height="340" alt="スクリーンショット 2025-09-06 0 18 26" src="https://github.com/user-attachments/assets/9e916a5d-88ad-4f2d-8b0c-a41983317252" />
-
-
+  - **機能**: 楕円の輪郭線を非表示にします
+  - **引数**: なし
+  - **戻り値**: `Ellipse`オブジェクト自身
 ***
-### outlineWidth
-すでに宣言されたEllipseインスタンスの枠線の太さを変更します。
-
-Syntax:
+### `outlineWidth(width: int)`
 ```python
-ellipse.outlineWidth(width) # -> 変更されたEllipseインスタンス
+ellipse.outlineWidth(width: int) # -> 'Ellipse'
 ```
-戻り値：変更されたEllipseインスタンス
 
-引数：
-| name | type | | 概要 | default |
-|:------|:---|:----|:-----|:----|
-| width | int | 必須 | 枠線の太さ | |
-
-Sample:
-```python
-# 枠線の太さを3に変更（わかりやすいように枠線の色を赤に設定）
-import citam_pydraw as cd
-
-window = cd.Window(200, 200)
-window.title("Ellipseクラス")
-
-ellipse = cd.Ellipse(90, 90, 100, 120)
-ellipse.outlineWidth(3)
-ellipse.outlineFill("red")
-
-window.show()
-```
-<img width="312" height="340" alt="スクリーンショット 2025-09-06 0 18 51" src="https://github.com/user-attachments/assets/6c8f5bdf-7ac0-4aad-b137-f5602a1ff7de" />
-
-
+  - **機能**: 楕円の輪郭線の太さを変更します
+  - **引数**:
+      - `width` (`int`): 設定したい太さ（ピクセル単位）
+  - **戻り値**: `Ellipse`オブジェクト自身
 ***
-### changeBasePoint
-すでに宣言されたEllipseインスタンスの回転の中心点となる座標を変更します。
-
-`changeBasePoint`メソッドを利用しない場合、回転の中心点は画面上の左上隅`x:0, y:0`となります。
-
-Syntax:
+### `setRotationCenter(base_x: int|float, base_y: int|float)`
 ```python
-ellipse.changeBasePoint(base_x, base_y) # -> 変更されたEllipseインスタンス
-```
-戻り値：変更されたEllipseインスタンス
-
-引数：
-| name | type | | 概要 | default |
-|:------|:---|:----|:-----|:----|
-| base_x | int, float | 必須 | 回転の中心に設定する座標点のx座標 | |
-| base_y | int, float | 必須 | 回転の中心に設定する座標点のy座標 | |
-
-Sample:
-```python
-import citam_pydraw as cd
-
-window = cd.Window(200, 200)
-window.title("Ellipseクラス")
-
-ellipse = cd.Ellipse(90, 90, 100, 120)
-
-print("RotationCenter:", ellipse.getInfo()["RotationCenter"])
-# -> RotationCenter: {'x': 0, 'y': 0}
-
-ellipse.changeBasePoint(200, 200)
-print("RotationCenter:", ellipse.getInfo()["RotationCenter"])
-# -> RotationCenter: {'x': 200, 'y': 200}
-
-window.show()
+ellipse.setRotationCenter(base_x: int|float, base_y: int|float) # -> 'Ellipse'
 ```
 
+  - **機能**: 回転の基準点を設定します
+  - **引数**:
+      - `base_x` (`int` または `float`): 新しい回転基準点のX座標
+      - `base_y` (`int` または `float`): 新しい回転基準点のY座標
+  - **戻り値**: `Ellipse`オブジェクト自身
 ***
-### rotate
-
-すでに宣言されたEllipseインスタンスを、初期値である画面上の左上隅`x:0, y:0`もしくは`changeBasePoint`メソッドで設定された座標点を中心として、`rotate`メソッドで指定した角度を内角とみなして回転させます。
-
-Syntax:
+### `rotate(angle: int)`
 ```python
-ellipse.rotate(angle) # -> 変更されたEllipseインスタンス
+ellipse.rotate(angle: int) # -> 'Ellipse'
 ```
-戻り値：変更されたEllipseインスタンス
 
-引数：
-| name | type | | 概要 | default |
-|:------|:---|:----|:-----|:----|
-| angle | int | 必須 | 回転の内角 | |
-
-Note:
-
-`angle`は正の値で指定された場合に時計回り、負の値の場合は反時計回りとなります。
-
-また、内角の指定は整数かつ度数法で行なってください。実数及び弧度法での指定には対応していません。
-
-`Ellipse`クラスで描画した場合の回転は、円周上を描画された図形が周回するものとなります。図形の傾きは変化しません。
-
-Sample:
-```python
-# 基準点を変更せずに30°回転
-import citam_pydraw as cd
-
-window = cd.Window(200, 200)
-window.title("Ellipseクラス")
-
-ellipse = cd.Ellipse(90, 90, 100, 120)
-print("RotationCenter:", ellipse.getInfo()["RotationCenter"])
-# -> RotationCenter: {'x': 0, 'y': 0}
-
-ellipse.rotate(30)
-
-window.show()
-```
-<img width="312" height="340" alt="スクリーンショット 2025-09-06 0 19 27" src="https://github.com/user-attachments/assets/9c28aff7-84a4-4035-baf7-097183d9ae47" />
-
-
-```python
-# 基準点を右下端に変更して30°回転
-import citam_pydraw as cd
-
-window = cd.Window(200, 200)
-window.title("Ellipseクラス")
-
-ellipse = cd.Ellipse(90, 90, 100, 120)
-ellipse.changeBasePoint(200, 200)
-print("RotationCenter:", ellipse.getInfo()["RotationCenter"])
-# -> RotationCenter: {'x': 200, 'y': 200}
-ellipse.rotate(30)
-
-window.show()
-```
-<img width="312" height="340" alt="スクリーンショット 2025-09-06 0 19 48" src="https://github.com/user-attachments/assets/8beade37-2b9c-4f3c-ba16-c969f84dca86" />
-
-
+  - **機能**: 設定された回転の中心点に対して、楕円を回転させます
+  - **引数**:
+      - `angle` (`int`): 回転させる角度（度数法）
+  - **戻り値**: `Ellipse`オブジェクト自身
 ***
-### delete
+### `getInfo()`
+```python
+ellipse.getInfo() #  -> dict
+```
 
-すでに宣言されたEllipseインスタンスを削除します。
-
-Syntax:
+  - **機能**: 楕円の現在の設定情報（中心点の座標、サイズ、色など）を辞書形式で取得します
+  - **引数**: なし
+  - **戻り値**: 楕円の情報を格納した`dict`
+***
+### `delete()`
 ```python
 ellipse.delete() # -> None
 ```
-戻り値：なし
 
-引数：なし
+  - **機能**: キャンバスから楕円を削除します
+  - **引数**: なし
+  - **戻り値**: なし
 
-Note:
-
-非表示ではなくインスタンスを削除するため、再描画が必要な場合は再度Ellipseインスタンスを作成する必要があります。
-
-また、`delete`メソッドを使用した後は、削除したインスタンスに対して他のメソッドを使用することはできません。
-
-Sample:
-```python
-# インスタンスを削除するため、描画されない
-import citam_pydraw as cd
-
-window = cd.Window(200, 200)
-window.title("Ellipseクラス")
-
-ellipse = cd.Ellipse(90, 90, 100, 120)
-ellipse.delete()
-
-window.show()
-```
-<img width="312" height="340" alt="スクリーンショット 2025-09-06 0 21 26" src="https://github.com/user-attachments/assets/079d05a9-e6c6-4666-99b8-9f85119f3288" />
-
-
-***
-### getInfo
-
-呼び出されたEllipseインスタンスに設定されている情報を出力します。
-
-Syntax:
-```python
-ellipse.getInfo() # -> Ellipseインスタンスに設定されている情報(dict)
-```
-戻り値：Ellipseインスタンスに設定されている情報(dict)
-
-引数：なし
-
+## Sample
 Sample:
 ```python
 import citam_pydraw as cd
@@ -368,7 +125,7 @@ ellipse.fill("red")
 ellipse.outlineFill("blue")
 ellipse.outlineWidth(3)
 
-ellipse.changeBasePoint(200, 200)
+ellipse.setRotationCenter(200, 200)
 ellipse.rotate(30)
 
 print(ellipse.getInfo())
@@ -377,4 +134,3 @@ print(ellipse.getInfo())
 window.show()
 ```
 <img width="312" height="340" alt="スクリーンショット 2025-09-06 0 22 05" src="https://github.com/user-attachments/assets/8b9c64fd-6822-4356-b67b-096ad912b7d1" />
-
