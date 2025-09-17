@@ -1,7 +1,7 @@
 
 `background()` メソッドは、アプリケーションウィンドウの背景色を変更します。
 
-### 使い方
+## 使い方
 
 ```python
 window.background(background: str) # -> 'Window'
@@ -20,7 +20,7 @@ window.background(background: str) # -> 'Window'
 
 **戻り値**: 背景色変更が適用された `Window` オブジェクト自身。これにより、メソッドチェーンが可能になります
 
-### エラーについて
+## エラーについて
 
 `background()` メソッドは、以下の条件で `BackgroundException` を送出する可能性があります。
 
@@ -29,7 +29,7 @@ window.background(background: str) # -> 'Window'
 | :----- | :----- | :----- |
 | `背景色に画像を指定することはできません` | `background()`メソッドの引数に画像が指定された場合に発生します。 | 背景色には色名またはカラーコードを指定してください。|
 
-### Sample
+## Sample
 
 ```python
 import citam_pydraw as cd
