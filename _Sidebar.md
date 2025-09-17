@@ -39,6 +39,7 @@ Window
 - [[size]]
 - [[title]]
 - [[background]]
+- [[show(window)]]
 
 Figure
 - [[fill]]
