@@ -20,7 +20,7 @@
 import citam_pydraw as cd
 
 # MAX_WIDTHの値を確認
-print(cd.MAX_WIDTH)
+print(cd.Window.MAX_WIDTH())
 # -> 1000
 ```
 
