@@ -6,7 +6,7 @@
 ```python
 Point(x: int|float, y: int|float, size: int|float)
 ```
-**機能**: 指定した座標に点を描画します。
+**機能**: 指定した座標に点を描画します
 
 **引数**:
 | name | type | | 概要 | default |
@@ -15,72 +15,72 @@ Point(x: int|float, y: int|float, size: int|float)
 | y | int, float | 必須 | 点を描画したいy座標 |  |
 | size | int, float | 必須 | 点の大きさ |  |
 
-**戻り値**: `Point` オブジェクト。
+**戻り値**: `Point` オブジェクト
 
 ## 利用可能なメソッド
 `Point` クラスは、基底クラスである `Figure` クラスのメソッドを継承しています。
 
-### `fill(color: str) -> 'Point'`
+### `fill(color: str)`
 ```python
 point.fill(color: str) # -> 'Point'
 ```
 
-  - **機能**: 点の塗りつぶし色を変更します。
+  - **機能**: 点の塗りつぶし色を変更します
   - **引数**:
-      - `color` (`str`): 設定したい色。
-  - **戻り値**: `Point` オブジェクト自身。
+      - `color` (`str`): 設定したい色
+  - **戻り値**: `Point` オブジェクト自身
 
-### `noFill() -> 'Point'`
+### `noFill()`
 ```python
 point.noFill() # -> 'Point'
 ```
 
-  - **機能**: 点の塗りつぶしを解除します。
-  - **引数**: なし。
-  - **戻り値**: `Point` オブジェクト自身。
+  - **機能**: 点の塗りつぶしを解除します
+  - **引数**: なし
+  - **戻り値**: `Point` オブジェクト自身
 
-### `setRotationCenter(base_x: int|float, base_y: int|float) -> 'Point'`
+### `setRotationCenter(base_x: int|float, base_y: int|float)`
 ```python
 point.setRotationCenter(base_x: int|float, base_y: int|float) # -> 'Point'
 ```
 
-  - **機能**: 回転の基準点を設定します。
+  - **機能**: 回転の基準点を設定します
   - **引数**:
-      - `base_x` (`int` または `float`): 新しい回転基準点のX座標。
-      - `base_y` (`int` または `float`): 新しい回転基準点のY座標。
-  - **戻り値**: `Point` オブジェクト自身。
+      - `base_x` (`int` または `float`): 新しい回転基準点のX座標
+      - `base_y` (`int` または `float`): 新しい回転基準点のY座標
+  - **戻り値**: `Point` オブジェクト自身
 
-### `rotate(angle: int) -> 'Point'`
+### `rotate(angle: int) `
 ```python
 point.rotate(angle: int) # -> 'Point'
 ```
 
-  - **機能**: 設定された回転の中心点に対して、点を回転させます。
+  - **機能**: 設定された回転の中心点に対して、点を回転させます
   - **引数**:
-      - `angle` (`int`): 回転させる角度（度数法）。
-  - **戻り値**: `Point` オブジェクト自身。
+      - `angle` (`int`): 回転させる角度（度数法）
+  - **戻り値**: `Point` オブジェクト自身
 
-### `getInfo() -> dict`
+### `getInfo()`
 ```python
 point.getInfo() # -> dict
 ```
 
-  - **機能**: 点の現在の設定情報を辞書形式で取得します。
-  - **引数**: なし。
-  - **戻り値**: 点の情報を格納した`dict`。
+  - **機能**: 点の現在の設定情報を辞書形式で取得します
+  - **引数**: なし
+  - **戻り値**: 点の情報を格納した`dict`
 
-### `delete() -> None`
+### `delete()`
 ```python
 point.delete() # -> None
 ```
 
-  - **機能**: キャンバスから点を削除します。
-  - **引数**: なし。
-  - **戻り値**: なし。
+  - **機能**: キャンバスから点を削除します
+  - **引数**: なし
+  - **戻り値**: なし
 
 ## エラーについて
 
-`Point` クラスは、`Figure` クラスの以下のメソッドをオーバーライドし、呼び出すとエラーを発生させます。
+`Point` クラスは、`Figure` クラスのメソッドをオーバーライドし、呼び出すとエラーを発生させます。
 
 | エラー | 原因 | 対処法 |
 | :----- | :----- | :----- |
