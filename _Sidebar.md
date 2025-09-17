@@ -33,6 +33,7 @@
 - [[getInfo]]
 - [[clear]]
 - [[stop(animetion)]]
+- [[delete]]
 
 Window
 - [[size]]
@@ -49,20 +50,17 @@ Figure
 - [[lineWeight]]
 - [[setRotationCenter]]
 - [[rotate]]
-- [[delete]]
 
 Text
 - [[font]]
 - [[fill]]
 - [[changeBasePoint]]
 - [[rotate]]
-- [[delete]]
 
 Image
 - [[changeAncker]]
 - [[rotate]]
 - [[show]]
-- [[delete]]
 
 Music
 - [[play]]
