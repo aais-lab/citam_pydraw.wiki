@@ -47,7 +47,7 @@ Figure
 - [[outlineWidth]]
 - [[outlineStyle]]
 - [[lineWeight]]
-- [[changeBasePoint]]
+- [[setRotationCenter]]
 - [[rotate]]
 - [[delete]]
 
