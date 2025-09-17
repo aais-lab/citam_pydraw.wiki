@@ -70,7 +70,7 @@ GUIアプリケーションにおけるウィンドウ作成、図形描画、�
     - Image
       - [[changeAncker]]
       - [[rotate]]
-      - [[show]]
+      - [[show(Image)]]
     - Music
       - [[play]]
       - [[stop]]
