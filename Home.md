@@ -46,6 +46,7 @@ GUIアプリケーションにおけるウィンドウ作成、図形描画、�
       - [[getInfo]]
       - [[clear]]
       - [[stop(animation)]]
+      - [[delete]]
     - Window
       - [[size]]
       - [[title]]
@@ -60,18 +61,15 @@ GUIアプリケーションにおけるウィンドウ作成、図形描画、�
       - [[lineWeight]]
       - [[setRotationCenter]]
       - [[rotate]]
-      - [[delete]]
     - Text
       - [[font]]
       - [[fill]]
       - [[changeBasePoint]]
       - [[rotate]]
-      - [[delete]]
     - Image
       - [[changeAncker]]
       - [[rotate]]
       - [[show]]
-      - [[delete]]
     - Music
       - [[play]]
       - [[stop]]
