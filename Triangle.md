@@ -8,7 +8,7 @@
 Triangle(x1: int|float, y1: int|float, x2: int|float, y2: int|float, x3: int|float, y3: int|float) # -> Triangle
 ```
 
-**機能**: 3つの頂点の座標を指定して三角形を描画します。
+**機能**: 3つの頂点の座標を指定して三角形を描画します
 
 **引数**:
 | name | type | | 概要 | default |
@@ -19,11 +19,11 @@ Triangle(x1: int|float, y1: int|float, x2: int|float, y2: int|float, x3: int|flo
 | y2 | int, float | 必須 | 頂点2のy座標 |  |
 | x3 | int, float | 必須 | 頂点3のx座標 |  |
 | y3 | int, float | 必須 | 頂点3のy座標 |  |
-- `x1`, `y1` (`int` または `float`): 1つ目の頂点の座標。
-- `x2`, `y2` (`int` または `float`): 2つ目の頂点の座標。
-- `x3`, `y3` (`int` または `float`): 3つ目の頂点の座標。
+- `x1`, `y1` (`int` または `float`): 1つ目の頂点の座標
+- `x2`, `y2` (`int` または `float`): 2つ目の頂点の座標
+- `x3`, `y3` (`int` または `float`): 3つ目の頂点の座標
 
-**戻り値**: 新しい`Triangle`オブジェクト。
+**戻り値**: 新しい`Triangle`オブジェクト
 
 ## 利用可能なメソッド
 
