@@ -29,7 +29,7 @@ Triangle(x1: int|float, y1: int|float, x2: int|float, y2: int|float, x3: int|flo
 
 `Triangle` クラスは、`Figure` クラスのメソッドを継承し、さらに独自のメソッドも持ちます。
 ***
-### `fill(color: str) -> 'Triangle'`
+### `fill(color: str)`
 ```python
 triangle.fill(color: str) # -> 'Triangle'
 ```
@@ -39,7 +39,7 @@ triangle.fill(color: str) # -> 'Triangle'
       - `color` (`str`): 設定したい色
   - **戻り値**: `Triangle`オブジェクト自身
 ***
-### `noFill() -> 'Triangle'`
+### `noFill()`
 ```python
 triangle.noFill() # -> 'Triangle'
 ```
@@ -48,7 +48,7 @@ triangle.noFill() # -> 'Triangle'
   - **引数**: なし
   - **戻り値**: `Triangle`オブジェクト自身
 ***
-### `outlineFill(color: str) -> 'Triangle'`
+### `outlineFill(color: str)`
 ```python
 triangle.outlineFill(color: str) # -> 'Triangle'
 ```
@@ -58,7 +58,7 @@ triangle.outlineFill(color: str) # -> 'Triangle'
       - `color` (`str`): 設定したい色
   - **戻り値**: `Triangle`オブジェクト自身
 ***
-### `noOutline() -> 'Triangle'`
+### `noOutline()`
 ```python
 triangle.noOutline() # -> 'Triangle'
 ```
@@ -67,7 +67,7 @@ triangle.noOutline() # -> 'Triangle'
   - **引数**: なし
   - **戻り値**: `Triangle`オブジェクト自身
 ***
-### `outlineWidth(width: int) -> 'Triangle'`
+### `outlineWidth(width: int)`
 ```python
 triangle.outlineWidth(width: int) # -> 'Triangle'
 ```
@@ -77,7 +77,7 @@ triangle.outlineWidth(width: int) # -> 'Triangle'
       - `width` (`int`): 設定したい太さ（ピクセル単位）
   - **戻り値**: `Triangle`オブジェクト自身
 ***
-### `setRotationCenter(base_x: int|float, base_y: int|float) -> 'Triangle'`
+### `setRotationCenter(base_x: int|float, base_y: int|float)`
 ```python
 triangle.setRotationCenter(base_x: int|float, base_y: int|float) # -> 'Triangle'
 ```
@@ -88,7 +88,7 @@ triangle.setRotationCenter(base_x: int|float, base_y: int|float) # -> 'Triangle'
       - `base_y` (`int` または `float`): 新しい回転基準点のY座標
   - **戻り値**: `Triangle`オブジェクト自身
 ***
-### `rotate(angle: int) -> 'Triangle'`
+### `rotate(angle: int)`
 ```python
 triangle.rotate(angle: int) # -> 'Triangle'
 ```
@@ -98,7 +98,7 @@ triangle.rotate(angle: int) # -> 'Triangle'
       - `angle` (`int`): 回転させる角度（度数法）
   - **戻り値**: `Triangle`オブジェクト自身
 ***
-### `getInfo() -> dict`
+### `getInfo()`
 ```python
 triangle.getInfo() # -> dict
 ```
@@ -107,7 +107,7 @@ triangle.getInfo() # -> dict
   - **引数**: なし
   - **戻り値**: 三角形の情報を格納した`dict`
 ***
-### `delete() -> None`
+### `delete()`
 ```python
 triangle.delete() # -> None
 ```
