@@ -113,7 +113,6 @@ ellipse.delete() # -> None
   - **戻り値**: なし
 
 ## Sample
-Sample:
 ```python
 import citam_pydraw as cd
 
