@@ -54,7 +54,7 @@ Figure
 Text
 - [[font]]
 - [[fill]]
-- [[changeBasePoint]]
+- [[setRotationCenter]]
 - [[rotate]]
 
 Image
