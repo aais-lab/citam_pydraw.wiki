@@ -65,7 +65,7 @@ Image
 
 Music
 - [[play]]
-- [[stop]]
+- [[stop(Music)]]
 
 ### Variables
 - [[変数アクセスガイド]]
