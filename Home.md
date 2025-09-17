@@ -58,7 +58,7 @@ GUIアプリケーションにおけるウィンドウ作成、図形描画、�
       - [[outlineWidth]]
       - [[outlineStyle]]
       - [[lineWeight]]
-      - [[changeBasePoint]]
+      - [[setRotationCenter]]
       - [[rotate]]
       - [[delete]]
     - Text
