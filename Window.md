@@ -25,7 +25,7 @@ Window(width: int = 500, height: int = 500, background: str = "white")
 
 ## 利用可能なメソッド
 ***
-### `size(width: int, height: int) -> 'Window'`
+### `size(width: int, height: int)`
 ```python
 window.size(width: int, height: int) # -> 'Window'
 ```
@@ -36,7 +36,7 @@ window.size(width: int, height: int) # -> 'Window'
       - `height` (`int`): 新しいウィンドウの高さ
   - **戻り値**: `Window`オブジェクト自身
 ***
-### `title(title: str) -> 'Window'`
+### `title(title: str)`
 ```python
 window.title(title: str) # -> 'Window'
 ```
@@ -46,7 +46,7 @@ window.title(title: str) # -> 'Window'
       - `title` (`str`): 設定したいタイトル
   - **戻り値**: `Window`オブジェクト自身
 ***
-### `background(background: str) -> 'Window'`
+### `background(background: str)`
 ```python
 window.background(background: str) # -> 'Window'
 ```
@@ -56,7 +56,7 @@ window.background(background: str) # -> 'Window'
       - `background` (`str`): 新しい背景色を色名またはカラーコードで指定します
   - **戻り値**: `Window`オブジェクト自身
 ***
-### `getInfo() -> dict`
+### `getInfo()`
 ```python
 window.getInfo() # -> dict
 ```
@@ -65,7 +65,7 @@ window.getInfo() # -> dict
   - **引数**: なし
   - **戻り値**: ウィンドウの情報を格納した`dict`
 ***
-### `show() -> None`
+### `show()`
 ```python
 window.show() # -> None
 ```
