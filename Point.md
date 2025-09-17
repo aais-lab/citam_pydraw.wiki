@@ -82,9 +82,10 @@ point.delete() # -> None
 
 `Point` クラスは、`Figure` クラスのメソッドをオーバーライドし、呼び出すとエラーを発生させます。
 
+**`NotFoundFunction`**:
 | エラー | 原因 | 対処法 |
 | :----- | :----- | :----- |
-| `NotFoundFunction` | 点は輪郭線を持たないため、`outlineFill()`、`noOutline()`、`outlineWidth()` メソッドは使用できません。これらのメソッドを呼び出すと、このエラーが送出されます。 | これらのメソッドは `Point` クラスでは利用できません。代わりに `fill()` や `noFill()` を使用して、点の色を変更してください。 |
+| `PointでoutlineFill関数は使用できません` | 点は輪郭線を持たないため、`outlineFill()`、`noOutline()`、`outlineWidth()` メソッドは使用できません。これらのメソッドを呼び出すと、このエラーが送出されます。 | これらのメソッドは `Point` クラスでは利用できません。代わりに `fill()` や `noFill()` を使用して、点の色を変更してください。 |
 
 ## Sample
 
