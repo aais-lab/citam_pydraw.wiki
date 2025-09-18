@@ -101,9 +101,9 @@ GUIアプリケーションにおけるウィンドウ作成、図形描画、�
       - [[availableFonts]]
 - **Error Handling**
   - [[エラーハンドリングガイド]]
+  - [[ColorError]]
   - [[ShapeError]]
   - [[FontError]]
-  - [[ColorError]]
   - [[FileTypeError]]
   - [[BackgroundException]]
   - [[NotFoundFunction]]
