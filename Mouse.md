@@ -61,9 +61,9 @@ mouse.X
 | `beforeX` | int | マウスカーソルの1フレーム前のX座標 |
 | `beforeY` | int | マウスカーソルの1フレーム前のY座標 |
 
-* **`isPressed`** : マウスのいずれかのボタンが現在押されている場合、`True`を返します。それ以外の場合は`False`です
-* **`pressButton`** : マウスボタンの名前は`"left"`, `"right"`, `"center"`の形で示されます
-  * Macのトラックパッドでは1本指クリックが`"left"`、2本指クリックが`"right"`で、`"center"`は使用されません
+- **`isPressed`** : マウスのいずれかのボタンが現在押されている場合、`True`を返します。それ以外の場合は`False`です
+- **`pressButton`** : マウスボタンの名前は`"left"`, `"right"`, `"center"`の形で示されます
+  - Macのトラックパッドでは1本指クリックが`"left"`、2本指クリックが`"right"`で、`"center"`は使用されません
 
 **活用例**: `pressButton`プロパティは、複数のボタンに対応するアプリケーションを構築する際に役立ちます。`isPressed`が`True`のときに、`pressButton`の値を確認することで、どのボタンが押されたかによって処理を分岐できます。
 
@@ -112,7 +112,7 @@ def check_mouse_state():
     print(f"最後に押されたボタン: {mouse.pressButton}")
     print(f"最後にクリックされた位置: ({mouse.pressX}, {mouse.pressY})")
 
-# デコレータ付き関数を実行
+# デコレートされた関数を実行
 draw_mouse_trail()
 
 # ウィンドウを表示
