@@ -39,11 +39,11 @@ def main():
 
 @cd.keyReleased
 def check_key():
-    # 'a'キーが押されたらメッセージを出力
+    # 'a'キーが離されたらメッセージを出力
     if keyboard.key == 'a':
         print("Aキーが押されました！")
     
-    # スペースキーが押されたら別のメッセージを出力
+    # スペースキーが離されたら別のメッセージを出力
     if keyboard.key == 'space':
         print("スペースキーが押されました！")
 
