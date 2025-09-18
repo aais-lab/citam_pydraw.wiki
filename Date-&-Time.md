@@ -38,7 +38,8 @@ print(date.year)
 |:------|:---|:-----|
 | `hour` | int | 現在の時 |
 | `minute` | int | 現在の分 |
-| `beforeX` | int | 現在の秒 |
+| `second` | int | 現在の秒 |
+| `milli_second` | float | 現在のミリ秒 |
 
 ## Sample
 
