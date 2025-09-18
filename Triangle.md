@@ -78,6 +78,7 @@ triangle.outlineWidth(width: int) # -> 'Triangle'
   - **戻り値**: `Triangle`オブジェクト自身
 ***
 ### `setRotationCenter(base_x: int|float, base_y: int|float)`
+> 旧`changeBasePoint`メソッドです。v3.0以降、名称が変更されました。動作は変更ありません。
 ```python
 triangle.setRotationCenter(base_x: int|float, base_y: int|float) # -> 'Triangle'
 ```
@@ -87,8 +88,6 @@ triangle.setRotationCenter(base_x: int|float, base_y: int|float) # -> 'Triangle'
       - `base_x` (`int` または `float`): 新しい回転基準点のX座標
       - `base_y` (`int` または `float`): 新しい回転基準点のY座標
   - **戻り値**: `Triangle`オブジェクト自身
-
-> v2系では`changeBasePoint`メソッドですが、名称が変更されました。動作は変更ありません。
 ***
 ### `rotate(angle: int)`
 ```python
