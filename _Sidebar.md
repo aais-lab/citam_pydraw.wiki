@@ -79,7 +79,7 @@ Run & Events
 - [[@animation]]
 - [[@mouseMoved]]
 - [[@mouseDragged]]
-- [[@mousePressde]]
+- [[@mousePressed]]
 - [[@mouseReleased]]
 - [[@keyPressed]]
 - [[@keyReleased]]
