@@ -137,3 +137,12 @@ print(triangle.getInfo())
 window.show()
 ```
 <img width="312" height="340" alt="スクリーンショット 2025-09-05 17 58 41" src="https://github.com/user-attachments/assets/3b242579-7e73-40d2-ba54-968c97acbcb9" />
+
+## エラーについて
+`Triangle` クラスは、以下の条件で `ColorError` を送出する可能性があります。
+
+**`ColorError`**:
+| エラー文 | 原因 | 対処法 |
+| :----- | :----- | :----- |
+| `m は指定可能な色名ではありません` | `fill()`メソッドや`outlineFill()`メソッドで`citam_pydraw`で使用できない色名を指定した | `availableColors`関数で色名が使用できるか確認してください |
+| `#GG00FF はカラーコードとして不正です` | `fill()`メソッドや`outlineFill()`メソッドで指定したカラーコードの形式や値の範囲が正しくない | カラーコードに誤りがないか確認してください |
