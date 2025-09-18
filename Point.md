@@ -49,6 +49,8 @@ point.setRotationCenter(base_x: int|float, base_y: int|float) # -> 'Point'
       - `base_x` (`int` または `float`): 新しい回転基準点のX座標
       - `base_y` (`int` または `float`): 新しい回転基準点のY座標
   - **戻り値**: `Point` オブジェクト自身
+
+> v2系では`changeBasePoint`メソッドですが、名称が変更されました。動作は変更ありません。
 ***
 ### `rotate(angle: int) `
 ```python
