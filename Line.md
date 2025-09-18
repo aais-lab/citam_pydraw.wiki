@@ -99,10 +99,19 @@ line.delete() # -> None
 
 ## エラーについて
 
+`Line` クラスは、以下のエラーを送出する可能性があります。
+**`ColorError`**:
+| エラー文 | 原因 | 対処法 |
+| :----- | :----- | :----- |
+| `m は指定可能な色名ではありません` | `fill()`メソッドで`citam_pydraw`で使用できない色名を指定した | `availableColors`関数で色名が使用できるか確認してください |
+| `#GG00FF はカラーコードとして不正です` | `fill()`メソッドで指定したカラーコードの形式や値の範囲が正しくない | カラーコードに誤りがないか確認してください |
+
 `Line` クラスは、`Figure` クラスの以下のメソッドをオーバーライドし、呼び出すとエラーを発生させます。これは、線が輪郭線を持たず、線の太さは`lineWeight`で設定されるためです。
+
+**`NotFoundFunction`**:
 | エラー | 原因 | 対処法 |
 | :----- | :----- | :----- |
-| `NotFoundFunction` | `outlineFill()`、`noOutline()`、`outlineWidth()` メソッドは`Line`クラスでは使用できません。 | 線に色を付ける場合は`fill()`または`noFill()`を、太さを変更する場合は`lineWeight()`を使用してください。 |
+| `LineでoutlineFill関数は使用できません` | `outlineFill()`、`noOutline()`、`outlineWidth()` メソッドは`Line`クラスでは使用できません。 | 線に色を付ける場合は`fill()`または`noFill()`を、太さを変更する場合は`lineWeight()`を使用してください。 |
 
 ## Sample
 ```python
