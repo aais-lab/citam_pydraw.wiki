@@ -98,7 +98,6 @@ Chack Available
 
 ## Error Handling
 - [[エラーハンドリングガイド]]
-- [[ColorError]]
 - [[ShapeError]]
 - [[FontError]]
 - [[ColorError]]
