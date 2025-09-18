@@ -83,7 +83,7 @@ GUIアプリケーションにおけるウィンドウ作成、図形描画、�
     - Run & Events
       - [[イベントハンドリングガイド]]
       - [[@animation]]
-      - [[@mouseMoves]]
+      - [[@mouseMoved]]
       - [[@mouseDragged]]
       - [[@mousePress]]
       - [[@mouseRelease]]
