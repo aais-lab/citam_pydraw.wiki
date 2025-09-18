@@ -125,7 +125,7 @@ window.show()
 <img width="312" height="340" alt="スクリーンショット 2025-09-03 19 44 13" src="https://github.com/user-attachments/assets/e51fba3e-aac8-4f58-9ded-c5452b91984d" />
 
 ## エラーについて
-`Point` クラスは、以下の条件で `ColorError` を送出する可能性があります。
+`Line` クラスは、以下の条件で `ColorError` を送出する可能性があります。
 
 **`ColorError`**:
 | エラー文 | 原因 | 対処法 |
