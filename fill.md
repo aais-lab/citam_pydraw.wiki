@@ -66,3 +66,12 @@ text.fill("blue")
 window.show()
 ```
 <img width="612" height="640" alt="スクリーンショット 2025-09-17 17 18 09" src="https://github.com/user-attachments/assets/8a80e448-ae9f-4eed-a294-913082e2a5e0" />
+
+## エラーについて
+`fill()` メソッドは、以下の条件で `ColorError` を送出する可能性があります。
+
+**`ColorError`**:
+| エラー文 | 原因 | 対処法 |
+| :----- | :----- | :----- |
+| `m は指定可能な色名ではありません` | `citam_pydraw`で使用できない色名を指定した | `availableColors`関数で色名が使用できるか確認してください |
+| `#GG00FF はカラーコードとして不正です` | カラーコードの形式や値の範囲が正しくない | カラーコードに誤りがないか確認してください |
