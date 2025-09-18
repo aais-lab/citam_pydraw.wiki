@@ -108,7 +108,6 @@ GUIアプリケーションにおけるウィンドウ作成、図形描画、�
   - [[BackgroundException]]
   - [[NotFoundFunction]]
   - [[LoadingException]]
-  - [[EnvironmentException]]
   - [[ProcessingIsLaggy]]
 - **よくある現象と対処法**
   - 準備中…
