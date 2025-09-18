@@ -77,7 +77,7 @@ Music
 Run & Events
 - [[イベントハンドリングガイド]]
 - [[@animation]]
-- [[@mouseMoves]]
+- [[@mouseMoved]]
 - [[@mouseDragged]]
 - [[@mousePress]]
 - [[@mouseRelease]]
