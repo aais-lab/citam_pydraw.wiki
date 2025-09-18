@@ -79,10 +79,10 @@ Run & Events
 - [[@animation]]
 - [[@mouseMoved]]
 - [[@mouseDragged]]
-- [[@mousePress]]
-- [[@mouseRelease]]
-- [[@keyPress]]
-- [[@keyRelease]]
+- [[@mousePressde]]
+- [[@mouseReleased]]
+- [[@keyPressed]]
+- [[@keyReleased]]
 
 Setting Change
 - [[animationSpeed]]
