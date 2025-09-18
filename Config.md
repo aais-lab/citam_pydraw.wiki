@@ -17,7 +17,7 @@ current_color_mode = cd.Config.COLOR_MODE()
 `Config` クラスは、以下のメソッドを通じて設定情報を提供します。これらはすべて静的メソッドであり、読み取り専用です。
 
 ### 設定値に関するメソッド
-
+***
 **`COLOR_MODE()`** (`str`):
 
 - **機能**: 現在のカラーモード（`"RGB"` または `"HSV"`）を文字列で返します。
@@ -27,7 +27,7 @@ current_color_mode = cd.Config.COLOR_MODE()
 current_mode = cd.Config.COLOR_MODE()
 print(f"現在のカラーモード: {current_mode}")
 ```
-
+***
 **`RATE()`** (`int`):
 
 - **機能**: アニメーションの速度設定の内部値（ミリ秒単位）を返します。この値は `animationSpeed()` 関数によって変更されます。
