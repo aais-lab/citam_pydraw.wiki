@@ -1,7 +1,7 @@
 
 `BackgroundException`は、ウィンドウの背景色に無効な値が指定された場合に発生する例外です。これは、背景として画像ファイルが指定されたことを示します。
 
-##　`BackgroundException`が送出されるケース
+## `BackgroundException`が送出されるケース
 
 このエラーは、`Window`クラスのコンストラクタまたは`background()`メソッドを使用する際に発生します。
 
@@ -10,7 +10,7 @@
 | :----- | :----- |
 | `background`引数に`Image`クラスのインスタンスなど、画像ファイルが直接指定された | `window.background(loadImage("sample.png"))`　|
 
-##　`try-except`ブロックでのエラーハンドリング
+## `try-except`ブロックでのエラーハンドリング
 
 `BackgroundException`が発生する可能性があるメソッドを呼び出す際は、`try-except`ブロックでエラーを捕捉し、適切に処理することをお勧めします。これにより、プログラムの予期せぬ終了を防ぎ、エラーメッセージをユーザーに分かりやすく表示できます。
 
