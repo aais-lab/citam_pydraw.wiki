@@ -72,6 +72,7 @@ Music
 - [[Mouse]]
 - [[Keyboard]]
 - [[Date & Time]]
+- [[Config]]
 
 ### Setting
 Run & Events
