@@ -81,6 +81,7 @@ quad.outlineWidth(width: int) # -> 'Quad'
   - **戻り値**: `Quad`オブジェクト自身
 ***
 ### `setRotationCenter(base_x: int|float, base_y: int|float)`
+> 旧`changeBasePoint`メソッドです。v3.0以降、名称が変更されました。動作は変更ありません。
 ```python
 quad.setRotationCenter(base_x: int|float, base_y: int|float) # -> 'Quad'
 ```
