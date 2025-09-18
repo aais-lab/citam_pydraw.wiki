@@ -79,6 +79,7 @@ GUIアプリケーションにおけるウィンドウ作成、図形描画、�
     - [[Mouse]]
     - [[Keyboard]]
     - [[Date & Time]]
+    - [[Config]]
   - Setting
     - Run & Events
       - [[イベントハンドリングガイド]]
