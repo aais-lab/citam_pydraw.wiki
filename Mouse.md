@@ -58,8 +58,6 @@ mouse.X
 |:------|:---|:-----|
 | `isPressed` | bool | マウスボタンが押されているか |
 | `pressButton` | str | 押されたマウスボタンの名前 |
-| `beforeX` | int | マウスカーソルの1フレーム前のX座標 |
-| `beforeY` | int | マウスカーソルの1フレーム前のY座標 |
 
 - **`isPressed`** : マウスのいずれかのボタンが現在押されている場合、`True`を返します。それ以外の場合は`False`です
 - **`pressButton`** : マウスボタンの名前は`"left"`, `"right"`, `"center"`の形で示されます
