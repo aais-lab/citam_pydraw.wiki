@@ -152,3 +152,12 @@ print(arc.getInfo())
 window.show()
 ```
 <img width="312" height="340" alt="スクリーンショット 2025-09-08 17 59 28" src="https://github.com/user-attachments/assets/f0f0c5ea-5547-47b9-b46a-e43dc0ab9b7e" />
+
+## エラーについて
+`Arc` クラスは、以下の条件で `ColorError` を送出する可能性があります。
+
+**`ColorError`**:
+| エラー文 | 原因 | 対処法 |
+| :----- | :----- | :----- |
+| `m は指定可能な色名ではありません` | `fill()`メソッドや`outlineFill()`メソッドで`citam_pydraw`で使用できない色名を指定した | `availableColors`関数で色名が使用できるか確認してください |
+| `#GG00FF はカラーコードとして不正です` | `fill()`メソッドや`outlineFill()`メソッドで指定したカラーコードの形式や値の範囲が正しくない | カラーコードに誤りがないか確認してください |
