@@ -105,7 +105,6 @@ Chack Available
 - [[BackgroundException]]
 - [[NotFoundFunction]]
 - [[LoadingException]]
-- [[EnvironmentException]]
 - [[ProcessingIsLaggy]]
 
 ## よくある現象と対処法
