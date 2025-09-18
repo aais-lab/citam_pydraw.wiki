@@ -10,13 +10,19 @@
 また`keyboard = KeyBoard()`は、**`window = Window()`もしくは`Window()`の後に記述される必要があります。** それ以前では内部的にまだインスタンスが生成されておらず、適切にイベント処理がバインドできません。
 
 ```python
-import [ライブラリ名] as mdl
+import citam_pydraw as cd
 
-# `keyboard = mdl.KeyBoard()` という記述でインスタンスを取得
-keyboard = mdl.KeyBoard()
+# 必ずウィンドウ生成を先に行う
+window = cd.Window()
+
+# `keyboard = cd.KeyBoard()` という記述でインスタンスを取得
+keyboard = cd.KeyBoard()
 
 # これで、`keyboard.key` などのプロパティにアクセスできるようになる
 current_key = keyboard.key
+print(current_key)
+
+window.show()
 ```
 
 ## 利用可能なプロパティ
